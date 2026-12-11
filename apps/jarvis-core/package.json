@@ -1,10 +1,10 @@
 {
   "name": "jarvis-core",
   "version": "0.0.1",
-  "description": "",
-  "author": "",
+  "description": "Core service for JARVIS, responsible for system integrations, authorization, tool execution and event-driven automation.",
+  "author": "Christian Lorenzen",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "nest build",
@@ -43,5 +43,10 @@
     "typescript": "^6.0.2",
     "vite": "^8.0.0",
     "vitest": "^4.1.2"
-  }
+  },
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=12 <13"
+  },
+  "packageManager": "npm@12.2.3"
 }
