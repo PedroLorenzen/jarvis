@@ -1,0 +1,10 @@
+#!/bin/sh
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+    echo "ERROR: Gitleaks is required."
+    exit 1
+fi
+
+echo "Running staged secret scan..."
+
+gitleaks git --staged --redact=100 .
