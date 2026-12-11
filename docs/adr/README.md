@@ -14,3 +14,4 @@ This directory documents the key architectural decisions in JARVIS.
 | 008 | [Custom AI Orchestration](008-ai-orchestration.md) |
 | 009 | [Row-Level Security](009-row-level-security.md) |
 | 010 | [GitHub Actions and n8n](010-automation.md) |
+| 011 | [Authorization](011-authorization.md) |
