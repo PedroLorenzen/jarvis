@@ -112,3 +112,26 @@ Background jobs are handled through Redis and BullMQ.
 - AI-generated actions are never implicitly trusted.
 - Authorization and privacy rules are enforced by code.
 - Unauthorized actions are denied by default.
+
+## Data Flow
+
+1. Core authenticates the user or incoming event.
+2. AI determines the required information or tools.
+3. Core authorizes and executes tool requests.
+4. AI processes retrieved data locally.
+5. The Privacy Gateway validates any external LLM request.
+6. AI validates the response and resolves local references.
+7. Core delivers the authorized result.
+
+External LLM requests are optional.
+
+## Trust Boundaries
+
+- External requests require authentication and authorization.
+- Internal services authenticate each other.
+- Tool requests require independent authorization.
+- Data retrieval respects user permissions.
+- External LLM requests require privacy validation.
+- Sensitive actions require human approval.
+- Retrieved content and AI responses are treated as untrusted input.
+- Failed security or privacy checks block the operation.
