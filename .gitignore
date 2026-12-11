@@ -1,0 +1,65 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+credentials/
+.npmrc
+.pypirc
+
+# Node.js / NestJS
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Testing and coverage
+coverage/
+.coverage
+htmlcov/
+
+# Logs
+logs/
+*.log
+
+# Local databases and private data
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql.gz
+data/
+backups/
+uploads/
+models/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+tmp/
+temp/
+*.tmp
