@@ -88,3 +88,27 @@ Background jobs are handled through Redis and BullMQ.
 | Jest | Core application testing |
 | Pytest | AI application testing |
 | Postman | API testing |
+
+## Service Boundaries
+
+### Core
+
+- Owns external system integrations and credentials.
+- Authorizes and executes business actions.
+- Manages events, background jobs and approvals.
+- Does not communicate directly with external LLMs.
+
+### AI
+
+- Owns AI orchestration, RAG and memory.
+- Proposes actions through structured tool requests.
+- Routes external LLM requests through the Privacy Gateway.
+- Does not access Zoho APIs or execute business actions directly.
+
+### Shared Rules
+
+- Services authenticate all internal API requests.
+- Each service owns its credentials and data access.
+- AI-generated actions are never implicitly trusted.
+- Authorization and privacy rules are enforced by code.
+- Unauthorized actions are denied by default.
