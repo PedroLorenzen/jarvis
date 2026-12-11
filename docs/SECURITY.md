@@ -64,3 +64,12 @@ JARVIS follows security-by-design and privacy-by-design principles.
 - Use synthetic data during initial development.
 - Review security-sensitive changes before merging.
 - Do not connect production systems until required security controls are implemented and tested.
+
+## Database Security
+
+- Enable and force RLS on access-controlled tables.
+- Use default-deny policies.
+- Separate application and migration roles.
+- Application roles must not own tables or bypass RLS.
+- Use trusted, transaction-scoped authorization context.
+- Test data isolation between users and organizations.
