@@ -64,3 +64,27 @@ Background jobs are handled through Redis and BullMQ.
 - Coolify for deployment.
 - GitHub Actions for CI/CD and security checks.
 - n8n for operational automation.
+
+## Technology Stack
+
+| Technology | Purpose |
+| --- | --- |
+| TypeScript | Core application language |
+| NestJS | Core application framework |
+| Python | AI application language |
+| FastAPI | AI service API |
+| Pydantic | Data validation |
+| OpenAI API | AI reasoning |
+| Ollama | Local embedding generation |
+| PostgreSQL | Persistent storage |
+| pgvector | Vector storage and similarity search |
+| Redis | Caching, queues and short-term memory |
+| BullMQ | Background job processing |
+| Microsoft Presidio | Sensitive data detection |
+| n8n | Workflow automation |
+| Docker Compose | Local infrastructure |
+| Coolify | Deployment |
+| GitHub Actions | CI/CD |
+| Jest | Core application testing |
+| Pytest | AI application testing |
+| Postman | API testing |
