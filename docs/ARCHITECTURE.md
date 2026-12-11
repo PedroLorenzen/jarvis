@@ -1,0 +1,66 @@
+# Architecture
+
+JARVIS is an AI assistant that combines AI reasoning, system integrations,
+knowledge retrieval and automation.
+
+## System Overview
+
+```mermaid
+flowchart TD
+    Cliq[Zoho Cliq] <--> Core[JARVIS Core - NestJS]
+    CRM[Zoho CRM] <--> Core
+    Desk[Zoho Desk] <--> Core
+    N8N[n8n] <--> Core
+    Core <--> AI[JARVIS AI - Python]
+    Core <--> Redis[(Redis)]
+    AI <--> Redis
+    AI <--> DB[(PostgreSQL / pgvector)]
+    AI <--> Ollama[Local Embeddings]
+    AI <--> Privacy[Privacy Gateway]
+    Privacy <--> OpenAI[OpenAI API]
+```
+
+## Applications
+
+### JARVIS Core
+
+- System integrations
+- Authentication and authorization
+- Tool execution
+- Event handling and scheduling
+- Human approvals
+
+### JARVIS AI
+
+- AI orchestration
+- Knowledge retrieval (RAG)
+- Memory management
+- Data processing
+- Privacy enforcement
+
+## Operating Modes
+
+- Interactive: Responds to user requests.
+- Reactive: Responds to system events.
+- Proactive: Performs scheduled tasks and analysis.
+
+## Design Principles
+
+- Deterministic code controls system behavior.
+- AI provides reasoning and recommendations.
+- Data is processed locally whenever possible.
+- External AI receives only explicitly permitted data.
+- Sensitive actions require human approval.
+- Services have clearly defined responsibilities.
+
+## Communication
+
+Services communicate through authenticated REST APIs.
+Background jobs are handled through Redis and BullMQ.
+
+## Infrastructure
+
+- Docker Compose for local development.
+- Coolify for deployment.
+- GitHub Actions for CI/CD and security checks.
+- n8n for operational automation.
