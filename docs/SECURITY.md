@@ -59,6 +59,31 @@ JARVIS follows security-by-design and privacy-by-design principles.
 | GitHub Actions | Automated security checks |
 | n8n | Security monitoring and notifications |
 
+### Local Git Hooks
+
+- Pre-commit scans staged secrets with Gitleaks and the complete active index
+  snapshot with Trivy, including when `GIT_INDEX_FILE` is set.
+- Pre-push retains Gitleaks' `--all` history scan and scans each unique pushed
+  commit tip with Trivy. Commit-referencing tags are peeled; deletions have no
+  snapshot. Intermediate commits receive secret scanning only.
+- Trivy scans vulnerabilities and misconfigurations, including development
+  dependencies. UNKNOWN, LOW and MEDIUM are reported; HIGH and CRITICAL block.
+  The temporarily accepted LOW finding in `minimatch@11.0.9` remains visible.
+- Git, Gitleaks, Trivy and Node.js (already required by Core) must be available
+  on PATH. Missing tools, scanner failures, invalid reports and Trivy warnings
+  block the operation. Reports are parsed as JSON, without installing a parser.
+- Snapshots use temporary indexes and `checkout-index`; neither the original
+  index nor working tree is modified. File hashes must match the Git blobs.
+  Working-tree Trivy configuration and ignore files are not loaded.
+- Sparse files are included. Symlinks, submodules, unresolved index entries,
+  checkout filters, `ident` and working-tree encodings are unsupported and block.
+  Any newline conversion that changes blob bytes also blocks. The current
+  repository does not require these content transformations.
+- Temporary files are removed on exit, HUP, INT and TERM. SIGKILL, power loss
+  and filesystem cleanup failures can leave temporary files requiring removal.
+
+See [hook tests and validation](../.githooks/tests/README.md) for reproduction.
+
 ## Development Rules
 
 - Use synthetic data during initial development.
