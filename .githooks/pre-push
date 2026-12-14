@@ -16,6 +16,7 @@ snapshot_init
 cat >"$snapshot_root/refs"
 oid_example=$(git hash-object --stdin </dev/null)
 tips=' '
+log_opts=--all
 while read -r local_ref local_oid remote_ref remote_oid extra || [ -n "$local_ref" ]; do
     if [ -z "$local_ref" ] || [ -z "$remote_ref" ] || [ -n "$extra" ]; then
         snapshot_error "Invalid pre-push ref information."
@@ -36,15 +37,17 @@ while read -r local_ref local_oid remote_ref remote_oid extra || [ -n "$local_re
         *" $commit "*) continue ;;
     esac
     tips="$tips$commit "
+    log_opts="$log_opts $commit"
     printf '%s\n' "$commit" >>"$snapshot_root/tips"
 done <"$snapshot_root/refs"
 
 echo "Running Git history secret scan..."
 
-if ! gitleaks git --log-opts="--all" --redact=100 . </dev/null; then
-    echo "ERROR: Gitleaks history scan failed." >&2
-    exit 1
-fi
+gitleaks git --log-opts="$log_opts" --redact=100 . </dev/null || {
+    scanner_status=$?
+    echo "ERROR: Gitleaks history scan failed (exit $scanner_status)." >&2
+    exit "$scanner_status"
+}
 
 if [ -f "$snapshot_root/tips" ]; then
     while read -r commit; do

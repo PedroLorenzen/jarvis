@@ -14,10 +14,11 @@ snapshot_init
 
 echo "Running staged secret scan..."
 
-if ! gitleaks git --staged --redact=100 . </dev/null; then
-    echo "ERROR: Gitleaks staged scan failed." >&2
-    exit 1
-fi
+gitleaks git --staged --redact=100 . </dev/null || {
+    scanner_status=$?
+    echo "ERROR: Gitleaks staged scan failed (exit $scanner_status)." >&2
+    exit "$scanner_status"
+}
 
 snapshot_staged
 sh .githooks/security-scan.sh "$snapshot_tree" "$snapshot_root"

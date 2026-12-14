@@ -11,7 +11,7 @@ snapshot_cleanup() {
     trap - 0
     if ! rm -rf -- "$snapshot_root"; then
         echo "ERROR: Snapshot cleanup failed: $snapshot_root" >&2
-        snapshot_status=1
+        [ "$snapshot_status" -ne 0 ] || snapshot_status=1
     fi
     exit "$snapshot_status"
 }
@@ -64,6 +64,8 @@ snapshot_materialize() {
     else
         [ "$?" -eq 1 ] || snapshot_error "Cannot validate snapshot entries."
     fi
+    # Git's quoted line protocol is decoded by check-attr and hash-object;
+    # filenames never become shell words. Unsupported filesystem names block.
     git ls-files >"$snapshot_root/paths" || snapshot_error "Cannot list snapshot paths."
     git check-attr --cached --stdin filter ident working-tree-encoding <"$snapshot_root/paths" \
         >"$snapshot_root/attributes" || snapshot_error "Cannot inspect checkout attributes."

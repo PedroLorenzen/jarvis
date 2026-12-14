@@ -38,8 +38,9 @@ if (tool === 'gitleaks') {
     log({tool, args});
     if (process.env.LEAK_EXIT) process.exit(Number(process.env.LEAK_EXIT));
     const staged = args.includes('--staged');
+    const logOpts = args.find(arg => arg.startsWith('--log-opts='))?.slice('--log-opts='.length).split(' ') || [];
     const diff = cp.execFileSync(process.env.REAL_GIT, staged ?
-        ['diff', '--cached'] : ['log', '-p', '--all'], {encoding: 'utf8'});
+        ['diff', '--cached'] : ['log', '-p', ...logOpts], {encoding: 'utf8'});
     if (diff.includes('fixture-secret')) {
         console.error(staged ? 'SIMULATED staged secret' : 'SIMULATED historical secret');
         process.exit(1);
@@ -82,7 +83,10 @@ switch (process.env.REPORT_MODE) {
     case 'wrong-target': report.ArtifactName = 'wrong'; break;
     case 'bad-summary': report.Results[0].MisconfSummary = {Failures: 1}; break;
     case 'warning': console.error('2026-01-01 WARN analyzer failed'); break;
+    case 'no-results': delete report.Results; break;
+    case 'empty-results': report.Results = []; break;
 }
+if (process.env.TRIVY_DIAGNOSTICS) console.error(process.env.TRIVY_DIAGNOSTICS);
 fs.writeFileSync(output, JSON.stringify(report));
 '''
 
@@ -108,7 +112,7 @@ class Hooks(unittest.TestCase):
         self.env.update({"GIT_CONFIG_NOSYSTEM": "1", "GIT_CONFIG_GLOBAL": os.devnull,
                          "TMPDIR": self.snapshots.as_posix(), "TEST_LOG": str(self.log),
                          "REAL_GIT": shutil.which("git"), "LEAK_EXIT": "", "TRIVY_EXIT": "",
-                         "REPORT_MODE": ""})
+                         "REPORT_MODE": "", "TRIVY_DIAGNOSTICS": ""})
         node = shutil.which("node")
         write(self.root / "stub.cjs", STUB)
         for tool in ("gitleaks", "trivy"):
@@ -159,7 +163,7 @@ class Hooks(unittest.TestCase):
         return {str(p.relative_to(self.repo)): hashlib.sha256(p.read_bytes()).hexdigest()
                 for p in self.repo.rglob('*') if p.is_file()}
 
-    def invoke(self, hook="pre-commit", refs="", blocked=False, message=None, scans=None, **env):
+    def invoke(self, hook="pre-commit", refs="", blocked=False, message=None, scans=None, exit_code=None, **env):
         before = self.state()
         alternate = Path(env["GIT_INDEX_FILE"]) if "GIT_INDEX_FILE" in env else None
         alt_before = alternate.read_bytes() if alternate else None
@@ -170,6 +174,8 @@ class Hooks(unittest.TestCase):
                                 input=refs.encode(), capture_output=True, timeout=180)
         output = (result.stdout + result.stderr).decode(errors='replace')
         self.assertEqual(result.returncode != 0, blocked, output)
+        if exit_code is not None:
+            self.assertEqual(result.returncode, exit_code, output)
         if message:
             self.assertIn(message, output)
         if blocked:
@@ -178,7 +184,7 @@ class Hooks(unittest.TestCase):
         if alternate:
             self.assertEqual(alt_before, alternate.read_bytes())
         self.assertEqual(list(self.snapshots.iterdir()), [], "Snapshot leak")
-        entries = [json.loads(line) for line in self.log.read_text().splitlines()] if self.log.exists() else []
+        entries = [json.loads(line) for line in self.log.read_text(encoding='utf-8').splitlines()] if self.log.exists() else []
         trivy = [entry for entry in entries if entry['tool'] == 'trivy']
         if scans is not None:
             self.assertEqual(len(trivy), scans, output)
@@ -239,7 +245,7 @@ class Hooks(unittest.TestCase):
         tip = self.commit()
         self.git('checkout', '--quiet', self.base)
         self.invoke('pre-push', self.refs(tip), blocked=True, message='SIMULATED-HIGH', scans=1)
-        self.assertIn('--log-opts=--all', self.last_entries[0]['args'])
+        self.assertIn('--log-opts=--all ' + tip, self.last_entries[0]['args'])
 
     def test_pushed_safe_vulnerable_worktree(self):
         self.fixture([{"severity": "HIGH"}])
@@ -252,6 +258,7 @@ class Hooks(unittest.TestCase):
         self.invoke('pre-push', self.refs(self.base, tip, tip), scans=2)
         self.assertNotEqual(self.last_scans[0]['contents'], self.last_scans[1]['contents'])
         self.assertEqual(sum(e['tool'] == 'gitleaks' for e in self.last_entries), 1)
+        self.assertIn(f'--log-opts=--all {self.base} {tip}', self.last_entries[0]['args'])
 
     def test_deletion(self):
         deletion = f"(delete) {'0' * len(self.base)} refs/heads/deleted {self.base}\n"
@@ -375,6 +382,21 @@ class Hooks(unittest.TestCase):
         self.fault_git('checkout-index', body='kill -TERM "$PPID"; exit 73')
         self.invoke(blocked=True, scans=0)
 
+    def test_cleanup_failure_preserves_scanner_status(self):
+        real_rm = subprocess.check_output([BASH, '-c', 'command -v rm'], text=True).strip()
+        write(self.bin / 'rm', '#!/bin/sh\n' + shlex.quote(real_rm) + ' "$@"\nexit 91\n')
+        (self.bin / 'rm').chmod(0o755)
+        self.invoke(blocked=True, LEAK_EXIT='73', exit_code=73, scans=0,
+                    message='Snapshot cleanup failed')
+
+    def test_report_no_results(self):
+        self.invoke(REPORT_MODE='no-results', exit_code=0, scans=1,
+                    message='UNKNOWN: 0, LOW: 0, MEDIUM: 0, HIGH: 0, CRITICAL: 0')
+
+    def test_report_empty_results(self):
+        self.invoke(REPORT_MODE='empty-results', exit_code=0, scans=1,
+                    message='Security scan passed.')
+
     def test_staged_secret(self):
         write(self.repo / 'secret.txt', 'fixture-secret')
         self.git('add', 'secret.txt')
@@ -461,6 +483,60 @@ class Hooks(unittest.TestCase):
         self.invoke('pre-push', self.refs(tip), blocked=True, message='leaks found', scans=0)
         self.assertTrue(any(finding['RuleID'] == 'github-pat' for finding in json.loads(self.leak_report.read_text())))
 
+    def test_real_unreferenced_push_history(self):
+        self.real_tools('gitleaks', 'trivy')
+        self.git('checkout', '--quiet', '--orphan', 'unreferenced')
+        self.real_secret()
+        secret_commit = self.commit()
+        self.git('rm', 'secret.txt')
+        tip = self.commit()
+        self.git('checkout', '--quiet', 'main')
+        self.git('branch', '-D', 'unreferenced')
+        self.assertNotIn(tip, self.git('rev-list', '--all'))
+        self.assertNotIn(secret_commit, self.git('rev-list', '--all'))
+        # Reproduce the gap before invoking the corrected hook.
+        old_scan = subprocess.run([BASH, '-c', 'export PATH="$TEST_PATH"; exec gitleaks git --log-opts=--all --redact=100 .'],
+                                 cwd=self.repo, env={**self.env, 'TEST_PATH': self.env['PATH']}, capture_output=True)
+        self.assertEqual(old_scan.returncode, 0, old_scan.stderr.decode(errors='replace'))
+        self.assertEqual(json.loads(self.leak_report.read_text()), [])
+        self.invoke('pre-push', self.refs(tip), blocked=True, message='leaks found', scans=0, exit_code=1)
+        findings = json.loads(self.leak_report.read_text())
+        self.assertTrue(any(f['RuleID'] == 'github-pat' and f['Commit'] == secret_commit for f in findings))
+
+    def test_real_report_without_results(self):
+        self.real_tools('trivy')
+        tree = self.root / 'empty snapshot'
+        tree.mkdir()
+        report_path = self.root / 'empty-report.json'
+        result = subprocess.run([REAL_TOOLS['trivy'], 'fs', '--config=', '--scanners', 'vuln,misconfig',
+                                 '--include-dev-deps', '--severity', 'UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL',
+                                 '--exit-code', '0', '--format', 'json', '--output', str(report_path), str(tree)],
+                                cwd=self.repo, env=self.env, capture_output=True, timeout=180)
+        self.assertEqual(result.returncode, 0, result.stderr.decode(errors='replace'))
+        self.assertNotIn('Results', json.loads(report_path.read_text()))
+        parsed = subprocess.run([shutil.which('node'), str(SOURCE / 'trivy-report.cjs'),
+                                 str(report_path), str(tree)], capture_output=True)
+        self.assertEqual(parsed.returncode, 0, parsed.stderr.decode(errors='replace'))
+        self.assertIn(b'UNKNOWN: 0, LOW: 0, MEDIUM: 0, HIGH: 0, CRITICAL: 0', parsed.stdout)
+
+    def test_real_license_only_warning(self):
+        self.real_tools('gitleaks', 'trivy')
+        write(self.repo / 'requirements.txt', '# No packages in this fixture.\n')
+        self.git('add', 'requirements.txt')
+        output = self.invoke(exit_code=0, scans=0, message='Security scan passed.',
+                             VIRTUAL_ENV=str(self.root / 'missing venv'))
+        self.assertIn('WARN', output)
+        self.assertIn('License detection is skipped.', output)
+
+    def test_real_license_warning_with_critical(self):
+        self.real_tools('gitleaks', 'trivy')
+        write(self.repo / 'requirements.txt', 'PyYAML==5.3\n')
+        self.git('add', 'requirements.txt')
+        output = self.invoke(blocked=True, exit_code=1, scans=0, message='CVE-2020-14343',
+                             VIRTUAL_ENV=str(self.root / 'missing venv'))
+        self.assertIn('License detection is skipped.', output)
+        self.assertRegex(output, r'CRITICAL CVE-2020-14343')
+
 
 def severity_test(severity, kind):
     def test(self):
@@ -496,6 +572,60 @@ def attribute_test(attribute):
 
 for _attribute in ['ident', 'working-tree-encoding=UTF-16']:
     setattr(Hooks, 'test_attribute_' + _attribute.split('=')[0].replace('-', '_'), attribute_test(_attribute))
+
+
+def filename_test(name, windows_unsupported=False):
+    def test(self):
+        self.git('config', 'core.protectNTFS', 'false')
+        blob = self.git('hash-object', '-w', '--stdin', input='Unusual filename contents\n')
+        self.git('update-index', '--add', '--cacheinfo', f'100644,{blob},{name}')
+        blocked = windows_unsupported and os.name == 'nt'
+        self.invoke(blocked=blocked, exit_code=1 if blocked else 0,
+                    message='Snapshot materialization failed' if blocked else 'Security scan passed.',
+                    scans=0 if blocked else 1)
+        if not blocked:
+            self.assertEqual(self.last_scans[0]['contents'][name], 'Unusual filename contents\n')
+    return test
+
+
+for _label, _name, _unsupported in [
+        ('apostrophe', "quoted'file.txt", False),
+        ('unicode', 'café-æøå-漢字-😀.txt', False),
+        ('leading_dash', '-leading-dash.txt', False),
+        ('shell_characters', 'brackets[1];$dollar.txt', False),
+        ('double_quote', 'quote"file.txt', True),
+        ('tab', 'tab\tfile.txt', True),
+        ('newline', 'line\nfile.txt', True),
+        ('backslash', 'back\\slash.txt', True)]:
+    setattr(Hooks, 'test_filename_' + _label, filename_test(_name, _unsupported))
+
+
+def diagnostic_test(kind, findings=False):
+    def test(self):
+        harmless = '2026-01-01 WARN [pip] Unable to find python `site-packages` directory. License detection is skipped. err="missing Python"'
+        messages = {
+            'license': harmless,
+            'notification': '2026-01-01 WARN [notification] Failed to create a request for Trivy api err="request"',
+            'analyzer': '2026-01-01 WARN [npm] Unable to resolve the version',
+            'unknown': '2026-01-01 WARN unrecognized operational warning',
+            'error': '2026-01-01 ERROR scanner failed',
+            'mixed': harmless + '\n2026-01-01 WARN [uv] Failed to parse uv lockfile',
+            'wrong-prefix': harmless.replace('[pip]', '[npm]'),
+            'changed-message': harmless.replace('skipped.', 'skipped. Vulnerability detection is skipped.'),
+        }
+        if findings:
+            self.stage([{'severity': 'HIGH'}])
+        blocked = findings or kind not in ('license', 'notification')
+        self.invoke(blocked=blocked, exit_code=1 if blocked else 0, scans=1,
+                    message='SIMULATED-HIGH' if findings else
+                    ('Trivy reported warnings or errors' if blocked else 'Security scan passed.'),
+                    TRIVY_DIAGNOSTICS=messages[kind])
+    return test
+
+
+for _kind in ['license', 'notification', 'analyzer', 'unknown', 'error', 'mixed', 'wrong-prefix', 'changed-message']:
+    setattr(Hooks, 'test_diagnostic_' + _kind.replace('-', '_'), diagnostic_test(_kind))
+setattr(Hooks, 'test_diagnostic_license_with_high', diagnostic_test('license', findings=True))
 
 
 def malformed_refs_test(kind):
@@ -538,7 +668,8 @@ def scanner_test(tool, missing, hook):
                     message=tool + ' is required' if missing else
                     ('Trivy execution failed' if tool == 'trivy' else
                      ('Gitleaks staged scan failed' if hook == 'pre-commit' else 'Gitleaks history scan failed')),
-                    scans=1 if tool == 'trivy' and not missing else 0, **env)
+                    scans=1 if tool == 'trivy' and not missing else 0,
+                    exit_code=1 if missing else 73, **env)
     return test
 
 

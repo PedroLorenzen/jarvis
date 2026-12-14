@@ -13,6 +13,7 @@ try {
     assert.ok(text(report.Trivy?.Version));
     assert.ok(text(report.CreatedAt) && !Number.isNaN(Date.parse(report.CreatedAt)));
     // Trivy omits Results when no supported files are found, including an empty tree.
+    // This validates report structure, not analyzer coverage of the snapshot.
     const results = report.Results === undefined ? [] : report.Results;
     assert.ok(Array.isArray(results));
     const counts = { UNKNOWN: 0, LOW: 0, MEDIUM: 0, HIGH: 0, CRITICAL: 0 };

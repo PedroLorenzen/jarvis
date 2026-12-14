@@ -63,15 +63,20 @@ JARVIS follows security-by-design and privacy-by-design principles.
 
 - Pre-commit scans staged secrets with Gitleaks and the complete active index
   snapshot with Trivy, including when `GIT_INDEX_FILE` is set.
-- Pre-push retains Gitleaks' `--all` history scan and scans each unique pushed
-  commit tip with Trivy. Commit-referencing tags are peeled; deletions have no
-  snapshot. Intermediate commits receive secret scanning only.
+- Pre-push scans Gitleaks history using `--all` plus each explicitly pushed
+  commit tip, including history unreachable from local refs. Trivy scans each
+  unique tip. Commit-referencing tags are peeled; deletions have no snapshot.
+  Intermediate commits receive secret scanning only.
 - Trivy scans vulnerabilities and misconfigurations, including development
   dependencies. UNKNOWN, LOW and MEDIUM are reported; HIGH and CRITICAL block.
   The temporarily accepted LOW finding in `minimatch@11.0.9` remains visible.
 - Git, Gitleaks, Trivy and Node.js (already required by Core) must be available
-  on PATH. Missing tools, scanner failures, invalid reports and Trivy warnings
-  block the operation. Reports are parsed as JSON, without installing a parser.
+  on PATH. Missing tools, scanner failures, invalid reports and unknown or
+  coverage-related Trivy warnings block. Only the exact pip license-metadata
+  and notification-request warnings documented in the tests are report-only.
+  Nonzero scanner exit codes are preserved; hook policy failures return 1.
+- JSON validation checks report structure, not analyzer coverage. Trivy may
+  legitimately omit `Results` when no supported targets produce results.
 - Snapshots use temporary indexes and `checkout-index`; neither the original
   index nor working tree is modified. File hashes must match the Git blobs.
   Working-tree Trivy configuration and ignore files are not loaded.
