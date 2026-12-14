@@ -1,0 +1,14 @@
+#!/bin/sh
+
+set -eu
+
+if ! command -v gitleaks >/dev/null 2>&1; then
+    echo "ERROR: Gitleaks is required."
+    exit 1
+fi
+
+echo "Running Git history secret scan..."
+
+gitleaks git --log-opts="--all" --redact=100 .
+
+sh .githooks/security-scan.sh
