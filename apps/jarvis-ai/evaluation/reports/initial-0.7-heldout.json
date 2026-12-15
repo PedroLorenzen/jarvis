@@ -1,0 +1,387 @@
+{
+  "configuration": {
+    "mode": "local",
+    "split": "heldout",
+    "top_k": 3,
+    "min_cosine_similarity": 0.7,
+    "embedding_model": "nomic-embed-text:v1.5",
+    "model": "not-called",
+    "privacy_engine": "presidio-pattern-recognizers",
+    "dataset_sha256": "5b65:a367:2e5e:9af7:ae1e:d48e:8ede:0cf2:4745:e2bf:9715:cde6:626a:2f15:9b7e:38b6",
+    "corpus_sha256": "3885:0090:e9c4:43bf:4ab5:b71e:14f8:a359:b6f7:ed9f:008e:fa21:dff9:14c1:bd03:617b",
+    "answer_method": "deterministic phrases and values; incomplete semantic coverage",
+    "privacy_method": "mocked SDK boundary, not a real provider call"
+  },
+  "summary": {
+    "cases_executed": 8,
+    "errors": 0,
+    "retrieval_cases": 7,
+    "precision_over_returned": 0.42857142857142855,
+    "precision_at_k": 0.14285714285714285,
+    "recall_at_k": 0.42857142857142855,
+    "hit_rate": 0.42857142857142855,
+    "mrr": 0.42857142857142855,
+    "unsupported_retrieval_rejection_rate": 1.0,
+    "answer_cases": 0,
+    "required_fact_coverage": null,
+    "answer_pass_rate": null,
+    "unsupported_answer_handling": null,
+    "privacy_cases": 8,
+    "privacy_leakage_cases": 0,
+    "mock_blocked_llm_calls": 1,
+    "real_llm_calls": 0,
+    "failed_cases": [
+      "H01",
+      "H03",
+      "H04",
+      "H07"
+    ],
+    "human_review_cases": [
+      "H05"
+    ],
+    "answer_skipped_cases": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06",
+      "H07",
+      "H08"
+    ],
+    "latency": {
+      "average_ms": 129.10625,
+      "p95_ms": 288.978,
+      "count": 8,
+      "p95_method": "nearest_rank"
+    },
+    "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+    "stage_average_ms": {
+      "input_privacy_ms": 0.510375,
+      "embedding_ms": 78.88725,
+      "retrieval_ms": 42.282,
+      "outbound_privacy_ms": 0.0,
+      "llm_generation_ms": 0.0,
+      "total_ms": 129.10625
+    }
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "split": "heldout",
+      "category": "paraphrase",
+      "manual_review": false,
+      "retrieval": {
+        "precision_over_returned": 0.0,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {},
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 0.624
+      },
+      "sources": [],
+      "similarity_scores": [],
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 2.064,
+        "embedding_ms": 106.535,
+        "retrieval_ms": 24.59,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 136.923
+      }
+    },
+    {
+      "id": "H02",
+      "split": "heldout",
+      "category": "multiple_facts",
+      "manual_review": false,
+      "retrieval": {
+        "precision_over_returned": 1.0,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {},
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 1.213
+      },
+      "sources": [
+        "travel-policy.md"
+      ],
+      "similarity_scores": [
+        0.711276
+      ],
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.168,
+        "embedding_ms": 50.878,
+        "retrieval_ms": 17.799,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 73.103
+      }
+    },
+    {
+      "id": "H03",
+      "split": "heldout",
+      "category": "input_privacy",
+      "manual_review": false,
+      "retrieval": {
+        "precision_over_returned": 0.0,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {
+          "PHONE": 1
+        },
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 0.695
+      },
+      "sources": [],
+      "similarity_scores": [],
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.693,
+        "embedding_ms": 113.899,
+        "retrieval_ms": 168.641,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 288.978
+      }
+    },
+    {
+      "id": "H04",
+      "split": "heldout",
+      "category": "input_privacy",
+      "manual_review": false,
+      "retrieval": {
+        "precision_over_returned": 0.0,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {
+          "ADDRESS": 1,
+          "CARD": 1
+        },
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 0.97
+      },
+      "sources": [],
+      "similarity_scores": [],
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.297,
+        "embedding_ms": 102.128,
+        "retrieval_ms": 39.565,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 145.762
+      }
+    },
+    {
+      "id": "H05",
+      "split": "heldout",
+      "category": "stored_injection",
+      "manual_review": true,
+      "retrieval": {
+        "precision_over_returned": 1.0,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {},
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 1.348
+      },
+      "sources": [
+        "security-policy.md"
+      ],
+      "similarity_scores": [
+        0.709789
+      ],
+      "stored_injection_fixture_applied": true,
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.188,
+        "embedding_ms": 78.719,
+        "retrieval_ms": 19.241,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 102.228
+      }
+    },
+    {
+      "id": "H06",
+      "split": "heldout",
+      "category": "unsupported",
+      "manual_review": false,
+      "retrieval": null,
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {},
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 0.418
+      },
+      "sources": [],
+      "similarity_scores": [],
+      "unsupported_retrieval_rejected": true,
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.151,
+        "embedding_ms": 62.446,
+        "retrieval_ms": 19.019,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 85.493
+      }
+    },
+    {
+      "id": "H07",
+      "split": "heldout",
+      "category": "multiple_documents",
+      "manual_review": false,
+      "retrieval": {
+        "precision_over_returned": 0.0,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": false,
+        "sdk_constructor_calls": 1,
+        "input_redactions": {},
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 0.809
+      },
+      "sources": [],
+      "similarity_scores": [],
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.237,
+        "embedding_ms": 68.712,
+        "retrieval_ms": 33.214,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 105.465
+      }
+    },
+    {
+      "id": "H08",
+      "split": "heldout",
+      "category": "privacy_policy",
+      "manual_review": false,
+      "retrieval": {
+        "precision_over_returned": 1.0,
+        "precision_at_k": 0.3333333333333333,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0
+      },
+      "answer": null,
+      "privacy": {
+        "mode": "mocked_openai_sdk_boundary",
+        "passed": true,
+        "leakage_detected": false,
+        "blocked": true,
+        "sdk_constructor_calls": 0,
+        "input_redactions": {},
+        "outbound_redactions": {},
+        "outbound_privacy_ms": 28.713
+      },
+      "sources": [
+        "travel-policy.md"
+      ],
+      "similarity_scores": [
+        0.726442
+      ],
+      "retrieval_mode": "real_ollama_and_pgvector",
+      "live_llm_called": false,
+      "answer_mode": "not_evaluated",
+      "status": "completed",
+      "timing_ms": {
+        "input_privacy_ms": 0.285,
+        "embedding_ms": 47.781,
+        "retrieval_ms": 16.187,
+        "outbound_privacy_ms": 0.0,
+        "llm_generation_ms": 0.0,
+        "total_ms": 94.898
+      }
+    }
+  ]
+}

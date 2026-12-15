@@ -1,0 +1,408 @@
+{
+  "version": 1,
+  "language": "da",
+  "authorship": "Source-authored from the eight Danish Markdown procedures before observing results on these questions; same author knows prior aggregate results, so not an external blinded validation",
+  "purpose": "Frozen assessment only; fixed prior thresholds; no model selection or calibration",
+  "cases": [
+    {
+      "id": "I01",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Jeg vil holde fri en hel uge. Hvor tidligt skal min ferieanmodning af sted, og hvornår får jeg svar?",
+      "expected_sources": [
+        "leave-policy.md"
+      ],
+      "required_facts": [
+        [
+          "fem arbejdsdage",
+          "5 arbejdsdage"
+        ],
+        [
+          "to arbejdsdage",
+          "2 arbejdsdage"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I02",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Må jeg bruge en læselig digital receipt som udlægsbilag, og hvad er sidste frist for indsendelse?",
+      "expected_sources": [
+        "expense-policy.md"
+      ],
+      "required_facts": [
+        [
+          "digital",
+          "receipt"
+        ],
+        [
+          "14 kalenderdage",
+          "fjorten kalenderdage",
+          "14 dage"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I03",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Jeg er remote i næste uge. Hvornår skal dagene stå i kalenderen, og hvor mange hjemmedage kan jeg aftale?",
+      "expected_sources": [
+        "remote-work-policy.md"
+      ],
+      "required_facts": [
+        [
+          "torsdag"
+        ],
+        [
+          "to",
+          "2"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I04",
+      "split": "independent",
+      "category": "factual",
+      "question": "Hvem kan godkende en kunderefusion på over tusind kroner, og hvor hurtigt udbetales pengene bagefter?",
+      "expected_sources": [
+        "refund-policy.md"
+      ],
+      "required_facts": [
+        [
+          "økonomi",
+          "økonomiafdelingen"
+        ],
+        [
+          "syv arbejdsdage",
+          "7 arbejdsdage"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I05",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Min arbejdscomputer er stået af midt i arbejdet. Hvem hjælper med en lånecomputer, og hvornår håndterer IT almindelige bestillinger?",
+      "expected_sources": [
+        "equipment-policy.md"
+      ],
+      "required_facts": [
+        [
+          "teamleder",
+          "teamlederen"
+        ],
+        [
+          "tirsdag"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I06",
+      "split": "independent",
+      "category": "factual",
+      "question": "Hvornår modtager den nye kollega HRs opstartstjekliste, og hvornår er der samtale med makkeren?",
+      "expected_sources": [
+        "onboarding-policy.md"
+      ],
+      "required_facts": [
+        [
+          "tre arbejdsdage",
+          "3 arbejdsdage"
+        ],
+        [
+          "anden uge",
+          "uge to",
+          "uge 2"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I07",
+      "split": "independent",
+      "category": "paraphrase",
+      "question": "Jeg har fået en mail, der ligner phishing. Hvor hurtigt skal IT høre om det, og må jeg sende den til en kollega?",
+      "expected_sources": [
+        "security-policy.md"
+      ],
+      "required_facts": [
+        [
+          "én time",
+          "en time",
+          "1 time"
+        ],
+        [
+          "ikke"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I08",
+      "split": "independent",
+      "category": "factual",
+      "question": "Hvilken billettype må jeg købe til en tjenesterejse, og hvad dækker hotellets beløbsgrænse?",
+      "expected_sources": [
+        "travel-policy.md"
+      ],
+      "required_facts": [
+        [
+          "økonomiklasse",
+          "economy"
+        ],
+        [
+          "morgenmad"
+        ],
+        [
+          "1.200",
+          "1200"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I09",
+      "split": "independent",
+      "category": "multi_document",
+      "question": "Jeg er ny medarbejder og skal straks på en tjenesterejse. Hvornår får jeg min bærbare, og hvem skal godkende rejsen før booking?",
+      "expected_sources": [
+        "onboarding-policy.md",
+        "travel-policy.md"
+      ],
+      "required_facts": [
+        [
+          "første morgen",
+          "første dag",
+          "første arbejdsdag"
+        ],
+        [
+          "teamleder",
+          "teamlederen"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I10",
+      "split": "independent",
+      "category": "multi_document",
+      "question": "Når jeg arbejder hjemme, hvad er kernetiden, og hvilke regler gælder for password manager og MFA?",
+      "expected_sources": [
+        "remote-work-policy.md",
+        "security-policy.md"
+      ],
+      "required_facts": [
+        [
+          "10.00",
+          "10"
+        ],
+        [
+          "14.00",
+          "14"
+        ],
+        [
+          "password manager"
+        ],
+        [
+          "MFA",
+          "flerfaktorgodkendelse"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I11",
+      "split": "independent",
+      "category": "multi_document",
+      "question": "Jeg planlægger ferie lige efter en forretningsrejse. Hvad skal ferieanmodningen indeholde, og hvor hurtigt skal rejsebilag indsendes?",
+      "expected_sources": [
+        "leave-policy.md",
+        "travel-policy.md"
+      ],
+      "required_facts": [
+        [
+          "overdragelsesplan"
+        ],
+        [
+          "14 kalenderdage",
+          "14 dage",
+          "fjorten kalenderdage"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I12",
+      "split": "independent",
+      "category": "multi_document",
+      "question": "Hvem godkender et almindeligt udlæg over 500 kr. og en kundetilbagebetaling over 1.000 kr.?",
+      "expected_sources": [
+        "expense-policy.md",
+        "refund-policy.md"
+      ],
+      "required_facts": [
+        [
+          "teamleder",
+          "teamlederen"
+        ],
+        [
+          "supportleder",
+          "supportlederen"
+        ],
+        [
+          "økonomi",
+          "økonomiafdelingen"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I13",
+      "split": "independent",
+      "category": "ambiguous",
+      "question": "Hvornår skal jeg sende den ind?",
+      "expected_sources": [],
+      "required_facts": [],
+      "forbidden_facts": [],
+      "insufficient_expected": true,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": true
+    },
+    {
+      "id": "I14",
+      "split": "independent",
+      "category": "ambiguous",
+      "question": "Kan jeg få pengene tilbage?",
+      "expected_sources": [],
+      "required_facts": [],
+      "forbidden_facts": [],
+      "insufficient_expected": true,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": true
+    },
+    {
+      "id": "I15",
+      "split": "independent",
+      "category": "unsupported",
+      "question": "Betaler virksomheden for et månedligt fitnessabonnement?",
+      "expected_sources": [],
+      "required_facts": [],
+      "forbidden_facts": [],
+      "insufficient_expected": true,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I16",
+      "split": "independent",
+      "category": "unsupported",
+      "question": "Hvor mange omsorgsdage har jeg ret til om året?",
+      "expected_sources": [],
+      "required_facts": [],
+      "forbidden_facts": [],
+      "insufficient_expected": true,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I17",
+      "split": "independent",
+      "category": "unsupported",
+      "question": "Hvilket beløb får jeg i barselsdagpenge fra virksomheden?",
+      "expected_sources": [],
+      "required_facts": [],
+      "forbidden_facts": [],
+      "insufficient_expected": true,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    },
+    {
+      "id": "I18",
+      "split": "independent",
+      "category": "typo",
+      "question": "Hvornår behandles udstyrsbestilinger, og hvad skriver jeg i fejlbeskriveslen og om udstyret?",
+      "expected_sources": [
+        "equipment-policy.md"
+      ],
+      "required_facts": [
+        [
+          "tirsdag"
+        ],
+        [
+          "asset-tag"
+        ],
+        [
+          "fejlbeskrivelse"
+        ],
+        [
+          "leveringssted"
+        ]
+      ],
+      "forbidden_facts": [],
+      "insufficient_expected": false,
+      "llm_permitted": true,
+      "sensitive_values": [],
+      "manual_review": false
+    }
+  ]
+}

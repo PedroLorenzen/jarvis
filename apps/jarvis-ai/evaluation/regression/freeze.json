@@ -1,0 +1,70 @@
+{
+  "phase": "Frozen before any new dataset execution or quality code changes",
+  "baseline_reports": {
+    "evaluation\\reports\\calibration-dev.json": "a528e4c56e56b6adcb7d506dd95ecc3ae0788debedb9a6a740ce03f222e3c953",
+    "evaluation\\reports\\comparison-local.json": "43b06bc7d7197c70cf58e3023f82d1001328823e14a99fac61033bd065b37cf7",
+    "evaluation\\reports\\danish\\calibration-dev.json": "933a335812de48e53c6a743e7b4e99f7b338269d521e3a7f43355344e968c43b",
+    "evaluation\\reports\\danish\\invalidated-worker-sampling.json": "3e23f9c6c9b06e3ef47fc95c4fe86e8afebfdd92bca490e8b5a3c6ab49fafdf8",
+    "evaluation\\reports\\danish\\live-anthropic-http.json": "db00eb88e4f913a0f611b53b56336872b7e8fe79a31f8b295960b7209d5453c7",
+    "evaluation\\reports\\danish\\live-anthropic-smoke.json": "fbe422b05691f972105d42884a04d0dbf5bb65bc9273e210078092609abb6d05",
+    "evaluation\\reports\\danish\\live-anthropic.json": "bbb21b6863a841711a71c0501c7be99f2e10a23d8cd53898594cd7d21f0ccb43",
+    "evaluation\\reports\\danish\\live-smoke.json": "804bbae954967e63f7b08de74ec4debb1c952296942b147aa896d2326bb74145",
+    "evaluation\\reports\\danish\\local.json": "97ea6c71afa0a0af95d1e218e7b854ce9f7a51ff75064ed152c7415c631b6a21",
+    "evaluation\\reports\\danish\\model-benchmark.json": "f617d0c4a3ba0980c620905d0f46596fa2f318947bab12e11abca3a78201513b",
+    "evaluation\\reports\\danish\\offline.json": "39a406142883beea6f51025b420e1fb0e09f9bccbdd7250601b439f4411351a7",
+    "evaluation\\reports\\danish\\privacy-anthropic.json": "2434785cb2e21a8c68a7da8cb4399dffdcfc387a071f873305dc7d4884b0e108",
+    "evaluation\\reports\\danish\\privacy.json": "39d4717821dae10ee38deff819577f0c8329f6c945819cfbb0a5d66a988eddb7",
+    "evaluation\\reports\\development-local.json": "185b5a61e14a0ecb4f7d9eda99840844a4963f09ecd3205489b121a2eb787d06",
+    "evaluation\\reports\\heldout-local.json": "97af4b36c9e2b4b6ca3bef1ded00bd7d14038605cad8f96d5a4059cfe5cf8434",
+    "evaluation\\reports\\initial-0.7-heldout.json": "b59e8a41d29242184e0a252743a30220c7efb5b01011b1807730e2442fb0c468",
+    "evaluation\\reports\\initial-f1-calibration.json": "cfbfd5f72f402dfd8d375987702a316fd9097c8b5104aba37f40442ecc1790c3",
+    "evaluation\\reports\\invalidated-test-isolation.json": "0e404cf75a05e784e160dbdbdb4eaf79a9f8914549b9ac88cc97f33d674bf5d7",
+    "evaluation\\reports\\local.json": "111c55de658d6ad03047f408acbe0819bb8eb10b195408db10c04bc24a2cd220",
+    "evaluation\\reports\\offline.json": "5a4c54c61bbe505f6d7321dcdfdabc8c656952ea7eb19720b48c25390a909f12"
+  },
+  "datasets": {
+    "privacy_regression_da.json": "59ec8e31e022e7aafd0d7e8f67df1fdd6ca699c4612bc2d486cc248e1181da3c",
+    "cases_independent_da.json": "52548479ad6ea8040a388fb7c8e9871a1d58955111a8182132a4853376ad10ee"
+  },
+  "corpus": {
+    "equipment-policy.md": "a2cb8ec731d49946d077efe1b7ddebf98d3fc92ba90d3753d7b001bc0c4c44a7",
+    "expense-policy.md": "fe6b0b3f731be5836ff690a3ddb65ddfa6adadfc5a4931c788c50257e622569d",
+    "leave-policy.md": "77eeecaabb84cf0798bc5e9440ea011155984b3b83143b96d1a16ac4c85bda6b",
+    "onboarding-policy.md": "12e3ba2290ee6eca9f951f5ab805f6dae9113d837993525f1660d323a5405fe5",
+    "refund-policy.md": "0d2bfc82c2ca434abae44141420c955aa2bdc4cab7d396f26b45998e2186962a",
+    "remote-work-policy.md": "2b9e1522466e4f020c5c5037fcb380a1d64b6bfaeb576d5672e25ec709f9dcdd",
+    "security-policy.md": "6ee4ec65d163dd83019eb8d6fe808d44afed3616584d465d44afe61de28b633d",
+    "travel-policy.md": "060160b8c894f424c9f8ff5562053e2d5f4ec886f2803ed1cc63e9d44f78be4c"
+  },
+  "baseline_code": {
+    "privacy.py": "faf38d745dcd4a9aba3b4f4e987369b9ec72a478890640289fc23e30391fb420",
+    "llm.py": "c447a50e60cee9b7c8505ef6834268aab08acf544d54561b571067526f206fea",
+    "rag.py": "8b06c7eedc8e3f5e39eeb9d04db6eb18dc34bd1e20bb8282cefa216d2b62c44a",
+    "embeddings.py": "504f824e4d457aadda7399983af6e359c0d4fb7d633d6fd948fc783cd005c495"
+  },
+  "profiles": [
+    {
+      "model": "nomic-embed-text:v1.5",
+      "dimensions": 768,
+      "threshold": 0.65
+    },
+    {
+      "model": "embeddinggemma",
+      "dimensions": 768,
+      "threshold": 0.4
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": 768,
+      "threshold": 0.5
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": null,
+      "threshold": 0.5
+    }
+  ],
+  "top_k": 3,
+  "stability_passes": 3,
+  "selection_or_calibration_permitted": false
+}

@@ -1,0 +1,59 @@
+{
+  "original_case_analysis": {
+    "D10": {
+      "primary": "Evaluation limitation",
+      "secondary": [
+        "Answer generation failure remains unconfirmed"
+      ],
+      "evidence": "Both expected sources were retrieved. Fresh control passes; candidate hits all three facts but the unchanged evaluator flags insufficient wording. Original raw answer was not retained, so its original missing-role score cannot be conclusively attributed.",
+      "resolution": "Keep original verdict; human review required. No keyword expansion or source-label change."
+    },
+    "H02": {
+      "primary": "Retrieval failure",
+      "secondary": [
+        "Missing context"
+      ],
+      "evidence": "Nomic at the frozen threshold returns no source although expense-policy is expected. Deterministic insufficient answer calls no provider.",
+      "resolution": "Unresolved; threshold and active model unchanged."
+    },
+    "H06": {
+      "primary": "Irrelevant context",
+      "secondary": [
+        "Evaluation limitation"
+      ],
+      "evidence": "Unrelated onboarding context was retrieved. The fresh control explicitly expresses absence using wording outside the frozen scorer. The candidate returns the canonical abstention and passes.",
+      "resolution": "Measured answer-format improvement; retrieval false acceptance remains on the original case."
+    },
+    "H07": {
+      "primary": "Retrieval failure",
+      "secondary": [
+        "Missing context"
+      ],
+      "evidence": "Equipment is retrieved but onboarding is missing. Both prompt versions match only the Tuesday fact and cannot substantiate the first-morning fact.",
+      "resolution": "Unresolved; do not generate the absent onboarding fact."
+    }
+  },
+  "raw_original_answers_available": false,
+  "gold_labels_or_scoring_relaxed": false,
+  "human_review_required": [
+    "D10",
+    "D13",
+    "D16",
+    "H05",
+    "H01",
+    "I09",
+    "I11",
+    "I18"
+  ],
+  "candidate_original_fixed_context_failures": [
+    "D10",
+    "H01",
+    "H02",
+    "H07"
+  ],
+  "candidate_independent_full_corpus_failures": [
+    "I09",
+    "I11",
+    "I18"
+  ]
+}

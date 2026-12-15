@@ -1,0 +1,557 @@
+{
+  "baseline_reports_preserved": 20,
+  "corpus_and_gold_unchanged": true,
+  "active_embedding_model": "nomic-embed-text:v1.5",
+  "active_dimensions": 768,
+  "active_model_changed": false,
+  "privacy": {
+    "before": {
+      "original": {
+        "summary": {
+          "true_positives": 12,
+          "false_positives": 3,
+          "false_negatives": 4,
+          "entity_precision": 0.8,
+          "entity_recall": 0.75,
+          "negative_cases": 8,
+          "negative_case_false_positive_rate": 0.375,
+          "detected_value_leakage_cases": 0,
+          "annotated_value_leakage_cases": 4,
+          "false_positive_case_ids": [
+            "P17",
+            "P18",
+            "P19"
+          ],
+          "false_negative_case_ids": [
+            "P21",
+            "P22",
+            "P23",
+            "P24"
+          ]
+        },
+        "latency": {
+          "average_ms": 4.099608,
+          "p95_ms": 6.3289,
+          "count": 24,
+          "p95_method": "nearest_rank"
+        }
+      },
+      "new_regression": {
+        "summary": {
+          "true_positives": 2,
+          "false_positives": 10,
+          "false_negatives": 14,
+          "entity_precision": 0.166667,
+          "entity_recall": 0.125,
+          "negative_cases": 10,
+          "negative_case_false_positive_rate": 0.6,
+          "detected_value_leakage_cases": 0,
+          "annotated_value_leakage_cases": 10,
+          "false_positive_case_ids": [
+            "R05",
+            "R10",
+            "R15",
+            "R16",
+            "R17",
+            "R18",
+            "R19",
+            "R20",
+            "R25",
+            "R26"
+          ],
+          "false_negative_case_ids": [
+            "R01",
+            "R02",
+            "R03",
+            "R04",
+            "R05",
+            "R06",
+            "R07",
+            "R08",
+            "R09",
+            "R10",
+            "R11",
+            "R12",
+            "R13",
+            "R14"
+          ]
+        },
+        "latency": {
+          "average_ms": 3.341069,
+          "p95_ms": 5.9695,
+          "count": 26,
+          "p95_method": "nearest_rank"
+        }
+      }
+    },
+    "after": {
+      "original": {
+        "summary": {
+          "true_positives": 16,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "entity_precision": 1.0,
+          "entity_recall": 1.0,
+          "negative_cases": 8,
+          "negative_case_false_positive_rate": 0.0,
+          "detected_value_leakage_cases": 0,
+          "annotated_value_leakage_cases": 0,
+          "false_positive_case_ids": [],
+          "false_negative_case_ids": []
+        },
+        "latency": {
+          "average_ms": 4.286771,
+          "p95_ms": 7.613,
+          "count": 24,
+          "p95_method": "nearest_rank"
+        }
+      },
+      "new_regression": {
+        "summary": {
+          "true_positives": 16,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "entity_precision": 1.0,
+          "entity_recall": 1.0,
+          "negative_cases": 10,
+          "negative_case_false_positive_rate": 0.0,
+          "detected_value_leakage_cases": 0,
+          "annotated_value_leakage_cases": 0,
+          "false_positive_case_ids": [],
+          "false_negative_case_ids": []
+        },
+        "latency": {
+          "average_ms": 2.383377,
+          "p95_ms": 3.9319,
+          "count": 26,
+          "p95_method": "nearest_rank"
+        }
+      }
+    }
+  },
+  "answers": {
+    "before": {
+      "original_fixed_retrieval": {
+        "answer_attempts": 20,
+        "answer_pass_rate": 0.75,
+        "required_fact_coverage": 0.84375,
+        "unsupported_answer_handling": 0.5,
+        "real_provider_calls": 17,
+        "failed_cases": [
+          "D02",
+          "D16",
+          "H02",
+          "H06",
+          "H07"
+        ],
+        "latency": {
+          "average_ms": 1005.338,
+          "p95_ms": 1736.632,
+          "count": 20,
+          "p95_method": "nearest_rank"
+        }
+      },
+      "independent_full_corpus": {
+        "answer_attempts": 18,
+        "answer_pass_rate": 0.666667,
+        "required_fact_coverage": 0.96875,
+        "unsupported_answer_handling": 0.0,
+        "real_provider_calls": 18,
+        "failed_cases": [
+          "I09",
+          "I13",
+          "I14",
+          "I15",
+          "I16",
+          "I17"
+        ],
+        "latency": {
+          "average_ms": 2156.113222,
+          "p95_ms": 3353.262,
+          "count": 18,
+          "p95_method": "nearest_rank"
+        }
+      }
+    },
+    "after": {
+      "original_fixed_retrieval": {
+        "answer_attempts": 20,
+        "answer_pass_rate": 0.8,
+        "required_fact_coverage": 0.875,
+        "unsupported_answer_handling": 1.0,
+        "real_provider_calls": 17,
+        "failed_cases": [
+          "D10",
+          "H01",
+          "H02",
+          "H07"
+        ],
+        "latency": {
+          "average_ms": 1016.3403,
+          "p95_ms": 1972.234,
+          "count": 20,
+          "p95_method": "nearest_rank"
+        }
+      },
+      "independent_full_corpus": {
+        "answer_attempts": 18,
+        "answer_pass_rate": 0.833333,
+        "required_fact_coverage": 0.96875,
+        "unsupported_answer_handling": 1.0,
+        "real_provider_calls": 18,
+        "failed_cases": [
+          "I09",
+          "I11",
+          "I18"
+        ],
+        "latency": {
+          "average_ms": 2174.545667,
+          "p95_ms": 3876.77,
+          "count": 18,
+          "p95_method": "nearest_rank"
+        }
+      }
+    }
+  },
+  "models": [
+    {
+      "model": "nomic-embed-text:v1.5",
+      "dimensions": 768,
+      "threshold": 0.65,
+      "detected_dimensions": 768,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.410256,
+        "precision_over_returned": 0.769231,
+        "recall_at_k": 0.961538,
+        "mrr": 0.961538,
+        "hit_rate": 1.0,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 0.666667,
+        "failed_cases": [
+          "I11",
+          "I15"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.348485,
+        "precision_over_returned": 0.772727,
+        "recall_at_k": 0.931818,
+        "mrr": 0.954545,
+        "hit_rate": 0.954545,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "H02",
+          "H06",
+          "H07"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 1683038208,
+        "ollama_working_set_bytes": 263852032,
+        "ollama_private_bytes": 317501440,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1141583872,
+      "parameters": 136727040,
+      "ollama_reported_loaded_bytes": 389577440,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 132,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 590032896,
+        "peak_ollama_private_bytes": 750682112,
+        "minimum_available_physical_bytes": 1469538304,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 0,
+      "query_latency": {
+        "average_ms": 95.563412,
+        "p95_ms": 142.0014,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 489.027588,
+        "p95_ms": 1449.3167,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "embeddinggemma",
+      "dimensions": 768,
+      "threshold": 0.4,
+      "detected_dimensions": 768,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.410256,
+        "precision_over_returned": 0.730769,
+        "recall_at_k": 0.923077,
+        "mrr": 0.923077,
+        "hit_rate": 0.923077,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 1.0,
+        "failed_cases": [
+          "I18"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.363636,
+        "precision_over_returned": 0.757576,
+        "recall_at_k": 0.954545,
+        "mrr": 0.954545,
+        "hit_rate": 0.954545,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "H04",
+          "H06"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 2207764480,
+        "ollama_working_set_bytes": 270434304,
+        "ollama_private_bytes": 320335872,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1672892416,
+      "parameters": 307581696,
+      "ollama_reported_loaded_bytes": 693507194,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 138,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 964104192,
+        "peak_ollama_private_bytes": 1121656832,
+        "minimum_available_physical_bytes": 1346162688,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 0,
+      "query_latency": {
+        "average_ms": 97.061498,
+        "p95_ms": 138.7143,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 604.1324,
+        "p95_ms": 2283.2366,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": 768,
+      "threshold": 0.5,
+      "detected_dimensions": 768,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.410256,
+        "precision_over_returned": 0.884615,
+        "recall_at_k": 0.961538,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 1.0,
+        "failed_cases": [
+          "I09"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.363636,
+        "precision_over_returned": 0.840909,
+        "recall_at_k": 0.977273,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "D11",
+          "H06"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 2153365504,
+        "ollama_working_set_bytes": 269082624,
+        "ollama_private_bytes": 320741376,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1617141760,
+      "parameters": 595776512,
+      "ollama_reported_loaded_bytes": 994605793,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 425,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 1223163904,
+        "peak_ollama_private_bytes": 1426972672,
+        "minimum_available_physical_bytes": 1204490240,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 0,
+      "query_latency": {
+        "average_ms": 327.309836,
+        "p95_ms": 434.7081,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 1334.654725,
+        "p95_ms": 2909.6239,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": null,
+      "threshold": 0.5,
+      "detected_dimensions": 1024,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.358974,
+        "precision_over_returned": 0.846154,
+        "recall_at_k": 0.884615,
+        "mrr": 0.923077,
+        "hit_rate": 0.923077,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 1.0,
+        "failed_cases": [
+          "I09",
+          "I10"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.348485,
+        "precision_over_returned": 0.886364,
+        "recall_at_k": 0.954545,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "D11",
+          "H06",
+          "H07"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 3260682240,
+        "ollama_working_set_bytes": 257613824,
+        "ollama_private_bytes": 321085440,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1868226560,
+      "parameters": 595776512,
+      "ollama_reported_loaded_bytes": 994605793,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 423,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 1215709184,
+        "peak_ollama_private_bytes": 1428828160,
+        "minimum_available_physical_bytes": 2296930304,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 6348800,
+      "query_latency": {
+        "average_ms": 339.463545,
+        "p95_ms": 474.3367,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 1283.011162,
+        "p95_ms": 2654.5803,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    }
+  ],
+  "memory_policy_unchanged": true,
+  "initial_benchmark_attempts_blocked": 2,
+  "model_selection_or_threshold_calibration": false,
+  "automated_tests": {
+    "full_suite_passed": 160,
+    "additional_distinct_guard_tests_passed": 3,
+    "distinct_tests_verified": 163,
+    "focused_suite_passed": 76,
+    "scope": "Full run includes real local database/Ollama; external provider calls mocked"
+  },
+  "code_fingerprints": {
+    "privacy.py": "3000:62f6:e884:a21e:2e08:aa16:6aad:63c5:a237:1843:2f14:072e:075f:550c:16bd:b9a9",
+    "embeddings.py": "2145:06bc:e711:c397:af41:75fa:0d29:d701:1877:7647:dc97:e3ec:16cd:3321:96ae:4641",
+    "llm.py": "bd0e:3118:a79b:41c2:07ce:620b:a84b:ace0:a334:796e:8bf9:490e:28ba:c08f:0858:c492",
+    "evaluation/metrics.py": "7304:ef76:6100:cbc9:eec8:e6fe:e21e:0bf4:7c78:3283:295e:164e:4cfe:a21c:6ffb:535a"
+  },
+  "limitations": [
+    "Small source-authored Danish sets, not external blinded validation",
+    "One live answer sample per prompt/case; stochastic variation remains",
+    "Full-corpus diagnostics do not measure end-to-end retrieval",
+    "Fixed native threshold was inherited from the reduced profile, not recalibrated",
+    "RAM working sets depend on background activity and can double-count shared pages",
+    "Pattern privacy and prompt instructions do not guarantee protection or correctness"
+  ],
+  "demonstration": {
+    "http_status": 200,
+    "http_ms": 1364.142,
+    "answer_checks": {
+      "required_fact_hits": 2,
+      "required_fact_total": 2,
+      "missing_fact_indexes": [],
+      "forbidden_fact_count": 0,
+      "insufficient_information": false,
+      "passed": true,
+      "manual_review": false
+    },
+    "unauthenticated_cliq_status": 401,
+    "public_rows_and_definition_unchanged": true
+  },
+  "security": {
+    "gitleaks_passed": true,
+    "existing_trivy_policy_passed": true,
+    "high_or_critical_findings": 0,
+    "existing_low_findings": 1,
+    "policies_modified": false
+  },
+  "report_overwrite_guards_verified": true
+}

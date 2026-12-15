@@ -1,0 +1,598 @@
+{
+  "configuration": {
+    "mode": "local_calibration",
+    "split": "dev",
+    "top_k": 3,
+    "min_cosine_similarity": null,
+    "embedding_model": "nomic-embed-text:v1.5",
+    "model": "not-called",
+    "privacy_engine": "presidio-pattern-recognizers",
+    "privacy_engine_version": "2.2.366",
+    "dataset_sha256": "5b65:a367:2e5e:9af7:ae1e:d48e:8ede:0cf2:4745:e2bf:9715:cde6:626a:2f15:9b7e:38b6",
+    "corpus_sha256": "3885:0090:e9c4:43bf:4ab5:b71e:14f8:a359:b6f7:ed9f:008e:fa21:dff9:14c1:bd03:617b",
+    "answer_method": "deterministic phrases and values; incomplete semantic coverage",
+    "privacy_method": "mocked SDK boundary, not a real provider call"
+  },
+  "objective": "mean of aggregate F1 over returned-document precision/recall and unsupported rejection",
+  "selection_order": "unsupported development rejection, then recall, then precision over returned documents",
+  "validation_caveat": "Held-out results were inspected during development; report descriptive performance, not untouched independent validation",
+  "embedding_cache": "reuse development embeddings across thresholds; timing is not comparable across candidates",
+  "candidates": [
+    {
+      "threshold": 0.0,
+      "objective": 0.27586206896551724,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.38095238095238093,
+        "precision_at_k": 0.38095238095238093,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "unsupported_retrieval_rejection_rate": 0.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 2.3505,
+          "p95_ms": 2.784,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D12"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 75.72775,
+          "p95_ms": 119.671,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.3143125,
+          "embedding_ms": 52.4274375,
+          "retrieval_ms": 17.296125,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 75.72775
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "objective": 0.27586206896551724,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.38095238095238093,
+        "precision_at_k": 0.38095238095238093,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "unsupported_retrieval_rejection_rate": 0.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 2.4758125,
+          "p95_ms": 4.602,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D12"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 21.7545,
+          "p95_ms": 25.5,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.1433125,
+          "embedding_ms": 0.001,
+          "retrieval_ms": 16.5106875,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 21.7545
+        }
+      }
+    },
+    {
+      "threshold": 0.3,
+      "objective": 0.27586206896551724,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.38095238095238093,
+        "precision_at_k": 0.38095238095238093,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "unsupported_retrieval_rejection_rate": 0.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 2.134375,
+          "p95_ms": 2.838,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D12"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 20.0315,
+          "p95_ms": 22.557,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.137875,
+          "embedding_ms": 0.001,
+          "retrieval_ms": 15.3355,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 20.0315
+        }
+      }
+    },
+    {
+      "threshold": 0.4,
+      "objective": 0.27586206896551724,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.38095238095238093,
+        "precision_at_k": 0.38095238095238093,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "unsupported_retrieval_rejection_rate": 0.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 2.4668125,
+          "p95_ms": 3.522,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D12"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 20.6675625,
+          "p95_ms": 23.955,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.1801875,
+          "embedding_ms": 0.0010625,
+          "retrieval_ms": 15.5584375,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 20.6675625
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "objective": 0.27586206896551724,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.38095238095238093,
+        "precision_at_k": 0.38095238095238093,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "unsupported_retrieval_rejection_rate": 0.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 1.8764375,
+          "p95_ms": 2.56,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D12"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 18.6323125,
+          "p95_ms": 21.077,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.1169375,
+          "embedding_ms": 0.001,
+          "retrieval_ms": 14.6649375,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 18.6323125
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "objective": 0.8385826771653544,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.5119047619047619,
+        "precision_at_k": 0.38095238095238093,
+        "recall_at_k": 1.0,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "unsupported_retrieval_rejection_rate": 1.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 1.6224375,
+          "p95_ms": 2.582,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 18.166625,
+          "p95_ms": 22.344,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.111,
+          "embedding_ms": 0.0009375,
+          "retrieval_ms": 14.426375,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 18.166625
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "objective": 0.875,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.75,
+        "precision_at_k": 0.2619047619047619,
+        "recall_at_k": 0.75,
+        "hit_rate": 0.7857142857142857,
+        "mrr": 0.7857142857142857,
+        "unsupported_retrieval_rejection_rate": 1.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 0.875125,
+          "p95_ms": 1.964,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D09",
+          "D10",
+          "D11",
+          "D14"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 19.3654375,
+          "p95_ms": 28.185,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.1446875,
+          "embedding_ms": 0.0010625,
+          "retrieval_ms": 15.965375,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 19.3654375
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "objective": 0.5,
+      "summary": {
+        "cases_executed": 16,
+        "errors": 0,
+        "retrieval_cases": 14,
+        "precision_over_returned": 0.0,
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "unsupported_retrieval_rejection_rate": 1.0,
+        "answer_cases": 0,
+        "answer_attempts": 0,
+        "required_fact_coverage": null,
+        "answer_pass_rate": null,
+        "unsupported_answer_handling": null,
+        "privacy_cases": 16,
+        "privacy_leakage_cases": 0,
+        "mock_blocked_llm_calls": 0,
+        "mock_outbound_privacy_latency": {
+          "average_ms": 0.5544375,
+          "p95_ms": 1.097,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "real_llm_calls": 0,
+        "failed_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "human_review_cases": [
+          "D13",
+          "D16"
+        ],
+        "answer_skipped_cases": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "D05",
+          "D06",
+          "D07",
+          "D08",
+          "D09",
+          "D10",
+          "D11",
+          "D12",
+          "D13",
+          "D14",
+          "D15",
+          "D16"
+        ],
+        "latency": {
+          "average_ms": 16.7168125,
+          "p95_ms": 18.733,
+          "count": 16,
+          "p95_method": "nearest_rank"
+        },
+        "latency_scope": "evaluation case including a separate mocked privacy probe; not HTTP latency",
+        "stage_average_ms": {
+          "input_privacy_ms": 0.118875,
+          "embedding_ms": 0.0009375,
+          "retrieval_ms": 13.8359375,
+          "outbound_privacy_ms": 0.0,
+          "llm_generation_ms": 0.0,
+          "total_ms": 16.7168125
+        }
+      }
+    }
+  ],
+  "recommended_min_cosine_similarity": 0.6,
+  "heldout_used_for_selection": false
+}

@@ -1,0 +1,39 @@
+{
+  "configuration": {
+    "mode": "live",
+    "split": "dev",
+    "top_k": 3,
+    "min_cosine_similarity": 0.65,
+    "language": "da",
+    "translated_before_embedding": false,
+    "embedding_model": "nomic-embed-text:v1.5",
+    "model": "gpt-6-luna",
+    "privacy_engine": "presidio-pattern-recognizers",
+    "privacy_engine_version": "2.2.366",
+    "dataset_sha256": "8c49:e5c5:456c:9cec:b9f0:6c4b:a394:52b9:4ee3:06b0:fba0:a440:3267:909d:7543:a292",
+    "corpus_sha256": "b764:8e26:ca4c:2cd4:f1ad:578b:07ae:1fd1:a74d:18b9:f71a:1576:981c:667b:63bd:8204",
+    "answer_method": "deterministic phrases and values; incomplete semantic coverage",
+    "privacy_method": "mocked SDK boundary, not a real provider call"
+  },
+  "scope": "one authorized smoke request; full live suite not run",
+  "case_id": "D01",
+  "outcome": "provider_authentication_rejected",
+  "http_status": 401,
+  "real_llm_requests": 1,
+  "generated_answers": 0,
+  "answer_quality_evaluated": false,
+  "root_openai_settings_loaded": true,
+  "model_access_verified": false,
+  "retrieval": {
+    "mode": "real_ollama_and_pgvector",
+    "expected_source_rank": 1,
+    "recall_at_k": 1.0,
+    "source": "leave-policy.md"
+  },
+  "privacy_checks": {
+    "mode": "mocked_openai_sdk_boundary",
+    "passed": true
+  },
+  "sensitive_fixtures_sent_to_real_provider": false,
+  "further_live_requests_stopped": true
+}
