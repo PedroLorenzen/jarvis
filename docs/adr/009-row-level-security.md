@@ -1,5 +1,7 @@
 # 009 - Row-Level Security
 
+**Status:** Planned
+
 ## Decision
 Enforce PostgreSQL RLS on access-controlled tables.
 

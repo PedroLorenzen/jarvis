@@ -1,5 +1,7 @@
 # 008 - Custom AI Orchestration
 
+**Status:** Partial — direct RAG flow, no agent orchestration
+
 ## Decision
 Implement AI orchestration directly in Python.
 

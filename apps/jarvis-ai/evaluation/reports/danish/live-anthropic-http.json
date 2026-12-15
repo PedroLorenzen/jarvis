@@ -1,0 +1,50 @@
+{
+  "provider": "anthropic",
+  "mode": "real_core_fastapi_ollama_pgvector_provider",
+  "case_id": "D02",
+  "scope": "one clean Danish question per route; no external Zoho delivery",
+  "unauthenticated_cliq_http_status": 401,
+  "assistant_http_status": 200,
+  "assistant_http_ms": 1288.357,
+  "answer_checks": {
+    "required_fact_hits": 1,
+    "required_fact_total": 2,
+    "missing_fact_indexes": [
+      1
+    ],
+    "forbidden_fact_count": 0,
+    "insufficient_information": false,
+    "passed": false,
+    "manual_review": false
+  },
+  "sources": [
+    "expense-policy.md"
+  ],
+  "metrics": {
+    "request_id": "23a6d6ae60674b98b5b358640d0c541f",
+    "input_privacy_ms": 6.408,
+    "embedding_ms": 154.155,
+    "retrieval_ms": 32.836,
+    "outbound_privacy_ms": 1.507,
+    "llm_generation_ms": 1035.866,
+    "total_ms": 1232.021,
+    "retrieved_source_count": 1,
+    "llm_called": true,
+    "external_request_blocked": false,
+    "input_redactions": {},
+    "outbound_redactions": {},
+    "similarity_scores": [
+      0.694351
+    ]
+  },
+  "authenticated_cliq_http_status": 200,
+  "initial_cliq_source_check_invalidated": "Harness checked leave source against expense case; corrected using authored expected sources",
+  "cliq_repeat_http_status": 200,
+  "cliq_repeat_has_expected_sources": true,
+  "configuration": {
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "max_output_tokens": 1200,
+    "effort": "low"
+  }
+}

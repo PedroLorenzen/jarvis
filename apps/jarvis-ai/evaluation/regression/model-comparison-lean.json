@@ -1,0 +1,190 @@
+{
+  "language": "da",
+  "frozen_assessment_only": true,
+  "threshold_calibration": false,
+  "model_selection": false,
+  "active_model_changed": false,
+  "public_rows_unchanged": true,
+  "independent_cases": 18,
+  "original_cases": 25,
+  "stability_passes": 3,
+  "real_provider_calls": 0,
+  "profiles": [
+    {
+      "model": "nomic-embed-text:v1.5",
+      "dimensions": 768,
+      "threshold": 0.65,
+      "detected_dimensions": null,
+      "status": "blocked_before_model_load",
+      "resource_eligible": false,
+      "model_loaded_by_this_run": false,
+      "independent": null,
+      "original_assessment": null,
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 1584709632,
+        "ollama_working_set_bytes": 287105024,
+        "ollama_private_bytes": 317779968,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "blocker": "Existing benchmark requires at least 1.5 GiB available physical RAM at startup",
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 0,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 0,
+        "peak_ollama_private_bytes": 0,
+        "minimum_available_physical_bytes": 0,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "query_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "embeddinggemma",
+      "dimensions": 768,
+      "threshold": 0.4,
+      "detected_dimensions": null,
+      "status": "blocked_before_model_load",
+      "resource_eligible": false,
+      "model_loaded_by_this_run": false,
+      "independent": null,
+      "original_assessment": null,
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 1590169600,
+        "ollama_working_set_bytes": 287105024,
+        "ollama_private_bytes": 317779968,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "blocker": "Existing benchmark requires at least 1.5 GiB available physical RAM at startup",
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 0,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 0,
+        "peak_ollama_private_bytes": 0,
+        "minimum_available_physical_bytes": 0,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "query_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": 768,
+      "threshold": 0.5,
+      "detected_dimensions": null,
+      "status": "blocked_before_model_load",
+      "resource_eligible": false,
+      "model_loaded_by_this_run": false,
+      "independent": null,
+      "original_assessment": null,
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 1602453504,
+        "ollama_working_set_bytes": 287105024,
+        "ollama_private_bytes": 317779968,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "blocker": "Existing benchmark requires at least 1.5 GiB available physical RAM at startup",
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 0,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 0,
+        "peak_ollama_private_bytes": 0,
+        "minimum_available_physical_bytes": 0,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "query_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": null,
+      "threshold": 0.5,
+      "detected_dimensions": null,
+      "status": "blocked_before_model_load",
+      "resource_eligible": false,
+      "model_loaded_by_this_run": false,
+      "independent": null,
+      "original_assessment": null,
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 1597001728,
+        "ollama_working_set_bytes": 287105024,
+        "ollama_private_bytes": 317779968,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "blocker": "Existing benchmark requires at least 1.5 GiB available physical RAM at startup",
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 0,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 0,
+        "peak_ollama_private_bytes": 0,
+        "minimum_available_physical_bytes": 0,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "query_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": null,
+        "p95_ms": null,
+        "count": 0,
+        "p95_method": "nearest_rank"
+      }
+    }
+  ]
+}

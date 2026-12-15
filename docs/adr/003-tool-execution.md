@@ -1,5 +1,7 @@
 # 003 - Deterministic Tool Execution
 
+**Status:** Planned
+
 ## Decision
 AI proposes actions. Core authorizes and executes them.
 

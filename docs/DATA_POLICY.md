@@ -1,61 +1,20 @@
-# Data Policy
+# Data policy
 
-JARVIS processes data locally whenever possible.
+## Current PoC
 
-## Data Classification
+Use fictional documents and questions only. Never ingest customer records, real personal information, credentials or confidential business data.
 
-| Classification | External LLM Access |
+Embeddings and retrieval run locally. Anthropic receives the sanitized question and retrieved document content, not the entire database. Pattern recognition can miss sensitive information; passing the guard is not authorization to disclose it.
+
+Keep secrets in private environment files. Do not commit them or include them in prompts, reports or screenshots. Sanitization does not guarantee zero retention; provider terms must be reviewed before real data use.
+
+## Before real data
+
+| Classification | Intended external access policy |
 | --- | --- |
-| Public | Allowed after validation |
-| Internal | Explicit approval required |
-| Confidential | Approved and minimized representations only |
-| Restricted | Prohibited |
-| Unclassified | Denied by default |
+| Public | After validation |
+| Internal | Explicit approval |
+| Confidential | Approved, minimized representation only |
+| Restricted or unclassified | Denied |
 
-## Data Access
-
-- Respect user and service permissions.
-- Preserve source-system access permissions.
-- Retrieve only necessary information.
-- Use explicit field allowlists.
-- Never grant AI direct access to business systems.
-
-## Data Isolation
-
-- Enforce PostgreSQL Row-Level Security (RLS).
-- Isolate user and organization data.
-- Apply access controls to documents, chunks and embeddings.
-- Isolate conversation history and persistent memory.
-- Enforce access controls on Redis data.
-- Deny access when authorization context is missing.
-- Invalidate access when source permissions change.
-
-## External AI
-
-- All requests pass through the Privacy Gateway.
-- Remove unnecessary and identifying information.
-- Block credentials and restricted data.
-- Never send raw CRM records, tickets or attachments.
-- Sensitive data detection alone cannot authorize disclosure.
-- Block requests when privacy validation fails.
-
-## Knowledge and Memory
-
-- Generate embeddings locally.
-- Apply access controls to knowledge retrieval.
-- Store only necessary information.
-- Enforce data retention and deletion policies.
-- Resolve pseudonymized references locally.
-- Validate permissions before restoring local references.
-
-## Logging
-
-- Never log credentials or sensitive payloads.
-- Record security events and authorization decisions.
-- Restrict access to audit logs.
-
-## Development
-
-- Use synthetic data until security controls are verified.
-- Never commit customer data to the repository.
-- Production data requires explicit authorization.
+These are future policy requirements, not implemented enforcement. Add permission-aware retrieval, tenant isolation, retention/deletion rules and explicit authorization before using real data.
