@@ -1,5 +1,7 @@
 # 005 - Privacy Gateway
 
+**Status:** Partial — pattern-based PoC only
+
 ## Decision
 Route all external LLM requests through a Privacy Gateway.
 

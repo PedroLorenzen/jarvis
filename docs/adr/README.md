@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-This directory documents the key architectural decisions in JARVIS.
+These records explain architectural decisions. Each record states whether the decision is implemented, partial or planned.
 
 | ID | Decision |
 | --- | --- |

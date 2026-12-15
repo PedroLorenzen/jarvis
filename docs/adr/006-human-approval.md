@@ -1,5 +1,7 @@
 # 006 - Human-in-the-loop
 
+**Status:** Planned
+
 ## Decision
 Require human approval for sensitive business actions.
 

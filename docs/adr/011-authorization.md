@@ -1,5 +1,7 @@
 # 011 - Authorization
 
+**Status:** Planned
+
 ## Decision
 Use role-based access control with granular permissions and row-level security.
 

@@ -1,5 +1,7 @@
 # 010 - GitHub Actions and n8n
 
+**Status:** Planned — independent CI and n8n not verified
+
 ## Decision
 Use GitHub Actions for CI/CD and n8n for operational automation.
 

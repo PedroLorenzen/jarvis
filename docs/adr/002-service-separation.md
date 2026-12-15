@@ -1,5 +1,7 @@
 # 002 - Service Separation
 
+**Status:** Implemented
+
 ## Decision
 Use NestJS for system integrations and Python for AI capabilities.
 
