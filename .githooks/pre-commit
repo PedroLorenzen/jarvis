@@ -1,0 +1,25 @@
+#!/bin/sh
+
+set -eu
+
+for scanner in gitleaks trivy node; do
+    if ! command -v "$scanner" >/dev/null 2>&1; then
+        echo "ERROR: $scanner is required."
+        exit 1
+    fi
+done
+
+. .githooks/snapshot.sh
+snapshot_init
+
+echo "Running staged secret scan..."
+
+gitleaks git --staged --redact=100 . </dev/null || {
+    scanner_status=$?
+    echo "ERROR: Gitleaks staged scan failed (exit $scanner_status)." >&2
+    exit "$scanner_status"
+}
+
+snapshot_staged
+sh .githooks/security-scan.sh "$snapshot_tree" "$snapshot_root"
+echo "Security scan passed."

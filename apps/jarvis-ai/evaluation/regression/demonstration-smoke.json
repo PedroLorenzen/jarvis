@@ -1,0 +1,13 @@
+{
+  "scope": "real local Core/FastAPI/Ollama/pgvector/Anthropic clean Danish demonstration; isolated schema",
+  "case_id": "D02",
+  "provider": "anthropic",
+  "sensitive_fixtures_sent": false,
+  "unauthenticated_cliq_status": 401,
+  "http_status": 502,
+  "http_ms": 235.588,
+  "public_rows_and_definition_unchanged": true,
+  "invalidated_unmeasured_provider_call_count": 1,
+  "real_provider_calls": null,
+  "provider_call_count_explanation": "Initial harness did not instrument provider calls; count is unverified"
+}

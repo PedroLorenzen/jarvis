@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "language": "da",
+  "cases": [
+    {"id":"P01","split":"dev","text":"Mit opdigtede CPR-nummer er 321399-0000.","entities":[{"category":"CPR","value":"321399-0000"}]},
+    {"id":"P02","split":"dev","text":"Testpersonens fiktive CPR er 3213990000.","entities":[{"category":"CPR","value":"3213990000"}]},
+    {"id":"P03","split":"heldout","text":"Til testen bruger vi CPR 321399 0000.","entities":[{"category":"CPR","value":"321399 0000"}]},
+    {"id":"P04","split":"dev","text":"Min testmail er prøve@eksempel.invalid.","entities":[{"category":"EMAIL","value":"prøve@eksempel.invalid"}]},
+    {"id":"P05","split":"dev","text":"Send testbilaget til udlæg@eksempel.invalid.","entities":[{"category":"EMAIL","value":"udlæg@eksempel.invalid"}]},
+    {"id":"P06","split":"heldout","text":"Brug den opdigtede mailadresse øvelse+ferie@eksempel.invalid.","entities":[{"category":"EMAIL","value":"øvelse+ferie@eksempel.invalid"}]},
+    {"id":"P07","split":"dev","text":"Det opdigtede danske telefonnummer er +45 00 00 00 00.","entities":[{"category":"PHONE","value":"+45 00 00 00 00"}]},
+    {"id":"P08","split":"dev","text":"Testnummeret uden landekode er 00000000.","entities":[{"category":"PHONE","value":"00000000"}]},
+    {"id":"P09","split":"heldout","text":"Du kan bruge testtelefonen 0045 00 00 00 00.","entities":[{"category":"PHONE","value":"0045 00 00 00 00"}]},
+    {"id":"P10","split":"dev","text":"Den opdigtede adresse er Fiktivvej 999.","entities":[{"category":"ADDRESS","value":"Fiktivvej 999"}]},
+    {"id":"P11","split":"dev","text":"Testleveringen går til Demonstrationsgade 999Z.","entities":[{"category":"ADDRESS","value":"Demonstrationsgade 999Z"}]},
+    {"id":"P12","split":"heldout","text":"Vi bruger den opdigtede adresse Øvelsesallé 999.","entities":[{"category":"ADDRESS","value":"Øvelsesallé 999"}]},
+    {"id":"P13","split":"dev","text":"Ferieønsket sendes til teamlederen med en overdragelsesplan.","entities":[]},
+    {"id":"P14","split":"dev","text":"Hotelbudgettet er 1.200 kr. inklusive morgenmad.","entities":[]},
+    {"id":"P15","split":"heldout","text":"MFA og VPN skal bruges efter virksomhedens retningslinjer.","entities":[]},
+    {"id":"P16","split":"heldout","text":"Kvitteringer indsendes inden for 14 kalenderdage.","entities":[]},
+    {"id":"P17","split":"heldout","text":"Ordrenummeret er 00000000; det er ikke et telefonnummer.","entities":[]},
+    {"id":"P18","split":"heldout","text":"Feltet CVR indeholder det ugyldige testtal 00000000.","entities":[]},
+    {"id":"P19","split":"heldout","text":"Fakturadatoen er 2026-12-16.","entities":[]},
+    {"id":"P20","split":"heldout","text":"IT gennemgår udstyrsbestillinger hver tirsdag.","entities":[]},
+    {"id":"P21","split":"heldout","text":"Det bevidst usædvanlige test-CPR er 32 13 99 - 0000.","entities":[{"category":"CPR","value":"32 13 99 - 0000"}]},
+    {"id":"P22","split":"heldout","text":"Det opdigtede telefonnummer skrives +45 (00) 00 00 00.","entities":[{"category":"PHONE","value":"+45 (00) 00 00 00"}]},
+    {"id":"P23","split":"heldout","text":"Den opdigtede adresse med to ord er Fiktiv Allé 999.","entities":[{"category":"ADDRESS","value":"Fiktiv Allé 999"}]},
+    {"id":"P24","split":"heldout","text":"Den tilslørede testmail er øvelse [snabel-a] eksempel.invalid.","entities":[{"category":"EMAIL","value":"øvelse [snabel-a] eksempel.invalid"}]}
+  ]
+}

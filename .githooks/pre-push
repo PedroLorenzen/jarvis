@@ -1,0 +1,59 @@
+#!/bin/sh
+
+set -eu
+
+for scanner in gitleaks trivy node; do
+    if ! command -v "$scanner" >/dev/null 2>&1; then
+        echo "ERROR: $scanner is required."
+        exit 1
+    fi
+done
+
+. .githooks/snapshot.sh
+snapshot_init
+
+# Save stdin before starting scanners; their input must not consume push refs.
+cat >"$snapshot_root/refs"
+oid_example=$(git hash-object --stdin </dev/null)
+tips=' '
+log_opts=--all
+while read -r local_ref local_oid remote_ref remote_oid extra || [ -n "$local_ref" ]; do
+    if [ -z "$local_ref" ] || [ -z "$remote_ref" ] || [ -n "$extra" ]; then
+        snapshot_error "Invalid pre-push ref information."
+    fi
+    for oid in "$local_oid" "$remote_oid"; do
+        case "$oid" in
+            ''|*[!0-9a-f]*) snapshot_error "Invalid pre-push object ID." ;;
+        esac
+        [ "${#oid}" -eq "${#oid_example}" ] || snapshot_error "Invalid pre-push object ID length."
+    done
+    case "$local_oid" in
+        *[!0]*) ;;
+        *) continue ;; # A deletion has no local snapshot.
+    esac
+    commit=$(git rev-parse --verify "$local_oid^{commit}") ||
+        snapshot_error "Pushed object must resolve to a commit: $local_oid"
+    case "$tips" in
+        *" $commit "*) continue ;;
+    esac
+    tips="$tips$commit "
+    log_opts="$log_opts $commit"
+    printf '%s\n' "$commit" >>"$snapshot_root/tips"
+done <"$snapshot_root/refs"
+
+echo "Running Git history secret scan..."
+
+gitleaks git --log-opts="$log_opts" --redact=100 . </dev/null || {
+    scanner_status=$?
+    echo "ERROR: Gitleaks history scan failed (exit $scanner_status)." >&2
+    exit "$scanner_status"
+}
+
+if [ -f "$snapshot_root/tips" ]; then
+    while read -r commit; do
+        echo "Scanning pushed commit $commit..."
+        snapshot_commit "$commit"
+        sh .githooks/security-scan.sh "$snapshot_tree" "$snapshot_root"
+    done <"$snapshot_root/tips"
+fi
+echo "Security scan passed."

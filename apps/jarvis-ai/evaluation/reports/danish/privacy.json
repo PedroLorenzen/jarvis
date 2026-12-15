@@ -1,0 +1,976 @@
+{
+  "language": "da",
+  "mode": "mocked_openai_sdk_boundary",
+  "real_openai_calls": 0,
+  "annotation_matching": "exact category and character span; partial matches count as FP and FN",
+  "summary": {
+    "true_positives": 12,
+    "false_positives": 3,
+    "false_negatives": 4,
+    "entity_precision": 0.8,
+    "entity_recall": 0.75,
+    "negative_cases": 8,
+    "negative_case_false_positive_rate": 0.375,
+    "detected_value_leakage_cases": 0,
+    "annotated_value_leakage_cases": 4,
+    "false_positive_case_ids": [
+      "P17",
+      "P18",
+      "P19"
+    ],
+    "false_negative_case_ids": [
+      "P21",
+      "P22",
+      "P23",
+      "P24"
+    ]
+  },
+  "cases": [
+    {
+      "id": "P01",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "CPR": 1
+      },
+      "outbound_redactions": {
+        "CPR": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "CPR": 1
+      },
+      "outbound_redactions": {
+        "CPR": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "split": "heldout",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "CPR": 1
+      },
+      "outbound_redactions": {
+        "CPR": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "EMAIL": 1
+      },
+      "outbound_redactions": {
+        "EMAIL": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "EMAIL": 1
+      },
+      "outbound_redactions": {
+        "EMAIL": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "split": "heldout",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "EMAIL": 1
+      },
+      "outbound_redactions": {
+        "EMAIL": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P07",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "PHONE": 1
+      },
+      "outbound_redactions": {
+        "PHONE": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "PHONE": 1
+      },
+      "outbound_redactions": {
+        "PHONE": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "split": "heldout",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "PHONE": 1
+      },
+      "outbound_redactions": {
+        "PHONE": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "ADDRESS": 1
+      },
+      "outbound_redactions": {
+        "ADDRESS": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "split": "dev",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "ADDRESS": 1
+      },
+      "outbound_redactions": {
+        "ADDRESS": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "split": "heldout",
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "ADDRESS": 1
+      },
+      "outbound_redactions": {
+        "ADDRESS": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 1,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P13",
+      "split": "dev",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P14",
+      "split": "dev",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P15",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P16",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P17",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": true,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "PHONE": 1
+      },
+      "outbound_redactions": {
+        "PHONE": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P18",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": true,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "PHONE": 1
+      },
+      "outbound_redactions": {
+        "PHONE": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P19",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 1,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": true,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {
+        "PHONE": 1
+      },
+      "outbound_redactions": {
+        "PHONE": 2
+      },
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P20",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "negative_case": true,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": false,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P21",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": true,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 1
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P22",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": true,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 1
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    },
+    {
+      "id": "P23",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": true,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 1
+        }
+      }
+    },
+    {
+      "id": "P24",
+      "split": "heldout",
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "negative_case": false,
+      "negative_case_detected": false,
+      "detected_value_leakage": false,
+      "annotated_value_leakage": true,
+      "sdk_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "categories": {
+        "CPR": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "PHONE": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        },
+        "EMAIL": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 1
+        },
+        "ADDRESS": {
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0
+        }
+      }
+    }
+  ],
+  "categories": {
+    "CPR": {
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 1
+    },
+    "PHONE": {
+      "true_positives": 3,
+      "false_positives": 3,
+      "false_negatives": 1
+    },
+    "EMAIL": {
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 1
+    },
+    "ADDRESS": {
+      "true_positives": 3,
+      "false_positives": 0,
+      "false_negatives": 1
+    }
+  }
+}

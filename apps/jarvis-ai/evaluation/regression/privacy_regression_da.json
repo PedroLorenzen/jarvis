@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "language": "da",
+  "authorship": "New synthetic annotations authored before executing either recognizer version; no individual-value exceptions permitted",
+  "cases": [
+    {
+      "id": "R01",
+      "split": "regression",
+      "text": "Testpersonens CPR er 39 13 99 - 0001.",
+      "entities": [
+        {
+          "category": "CPR",
+          "value": "39 13 99 - 0001"
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "split": "regression",
+      "text": "Et ugyldigt test-CPR: 391399\t-\t0002.",
+      "entities": [
+        {
+          "category": "CPR",
+          "value": "391399\t-\t0002"
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "split": "regression",
+      "text": "Test-CPR er 39 13 99 0003.",
+      "entities": [
+        {
+          "category": "CPR",
+          "value": "39 13 99 0003"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "split": "regression",
+      "text": "Fiktivt CPR: 391399\n0004.",
+      "entities": [
+        {
+          "category": "CPR",
+          "value": "391399\n0004"
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "split": "regression",
+      "text": "Testtelefonen er (+45) 00 00 00 01.",
+      "entities": [
+        {
+          "category": "PHONE",
+          "value": "(+45) 00 00 00 01"
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "split": "regression",
+      "text": "Ring til det opdigtede nummer (00) 00-00-02.",
+      "entities": [
+        {
+          "category": "PHONE",
+          "value": "(00) 00-00-02"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "split": "regression",
+      "text": "Fiktiv mobil: +45(00)000003.",
+      "entities": [
+        {
+          "category": "PHONE",
+          "value": "+45(00)000003"
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "split": "regression",
+      "text": "Kontakttelefon i testdata: 0045 (00) 00.00.04.",
+      "entities": [
+        {
+          "category": "PHONE",
+          "value": "0045 (00) 00.00.04"
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "split": "regression",
+      "text": "Leveringsadressen i øvelsen er Store Fiktive Allé 998B.",
+      "entities": [
+        {
+          "category": "ADDRESS",
+          "value": "Store Fiktive Allé 998B"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "split": "regression",
+      "text": "Send til Gammel Øvelsesvej 997.",
+      "entities": [
+        {
+          "category": "ADDRESS",
+          "value": "Gammel Øvelsesvej 997"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "split": "regression",
+      "text": "Mødestedet i testdata er Nørre Demonstrations Torv 996.",
+      "entities": [
+        {
+          "category": "ADDRESS",
+          "value": "Nørre Demonstrations Torv 996"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "split": "regression",
+      "text": "Testmail: bilag (snabel-a) øvelse.invalid.",
+      "entities": [
+        {
+          "category": "EMAIL",
+          "value": "bilag (snabel-a) øvelse.invalid"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "split": "regression",
+      "text": "Mailen er prøve [at] eksempel [punktum] invalid.",
+      "entities": [
+        {
+          "category": "EMAIL",
+          "value": "prøve [at] eksempel [punktum] invalid"
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "split": "regression",
+      "text": "Skriv til udlæg at testfirma dot invalid i øvelsen.",
+      "entities": [
+        {
+          "category": "EMAIL",
+          "value": "udlæg at testfirma dot invalid"
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "split": "regression",
+      "text": "Ordre-ID: 00000012.",
+      "entities": []
+    },
+    {
+      "id": "R16",
+      "split": "regression",
+      "text": "Ordrenr. 00000013 er klar til den fiktive test.",
+      "entities": []
+    },
+    {
+      "id": "R17",
+      "split": "regression",
+      "text": "Det syntetiske CVR-nr. er 00000014.",
+      "entities": []
+    },
+    {
+      "id": "R18",
+      "split": "regression",
+      "text": "Registreringsfelt cvr_number: 00000015.",
+      "entities": []
+    },
+    {
+      "id": "R19",
+      "split": "regression",
+      "text": "Leveringsdato: 2027-01-19.",
+      "entities": []
+    },
+    {
+      "id": "R20",
+      "split": "regression",
+      "text": "Fakturadatoen er 19.01.2027.",
+      "entities": []
+    },
+    {
+      "id": "R21",
+      "split": "regression",
+      "text": "Afregningsdato: 19/01/2027.",
+      "entities": []
+    },
+    {
+      "id": "R22",
+      "split": "regression",
+      "text": "Hotelbeløbet er 1.200 kr.; vi mødes kl. 10.00.",
+      "entities": []
+    },
+    {
+      "id": "R23",
+      "split": "regression",
+      "text": "Et punktum og ordet at er ikke i sig selv en e-mailadresse.",
+      "entities": []
+    },
+    {
+      "id": "R24",
+      "split": "regression",
+      "text": "Teamlederen behandler bilag efter den interne vejledning.",
+      "entities": []
+    },
+    {
+      "id": "R25",
+      "split": "regression",
+      "text": "Ordrenr. 00000016; telefon: 00000017.",
+      "entities": [
+        {
+          "category": "PHONE",
+          "value": "00000017"
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "split": "regression",
+      "text": "CVR 00000018, mobilnummer: +45 00 00 00 19.",
+      "entities": [
+        {
+          "category": "PHONE",
+          "value": "+45 00 00 00 19"
+        }
+      ]
+    }
+  ]
+}

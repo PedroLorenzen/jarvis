@@ -1,0 +1,79 @@
+{
+  "configuration": {
+    "mode": "live",
+    "split": "dev",
+    "top_k": 3,
+    "min_cosine_similarity": 0.65,
+    "language": "da",
+    "translated_before_embedding": false,
+    "embedding_model": "nomic-embed-text:v1.5",
+    "provider": "anthropic",
+    "model": "claude-haiku-5-5",
+    "privacy_engine": "presidio-pattern-recognizers",
+    "privacy_engine_version": "2.2.366",
+    "dataset_sha256": "8c49:e5c5:456c:9cec:b9f0:6c4b:a394:52b9:4ee3:06b0:fba0:a440:3267:909d:7543:a292",
+    "corpus_sha256": "b764:8e26:ca4c:2cd4:f1ad:578b:07ae:1fd1:a74d:18b9:f71a:1576:981c:667b:63bd:8204",
+    "answer_method": "deterministic phrases and values; incomplete semantic coverage",
+    "privacy_method": "mocked SDK boundary, not a real provider call",
+    "max_output_tokens": 1200,
+    "effort": "low"
+  },
+  "scope": "one authorized Danish smoke case",
+  "transport": {
+    "http_status": 200,
+    "completed": true,
+    "output_tokens": 132
+  },
+  "case": {
+    "id": "D01",
+    "split": "dev",
+    "category": "factual",
+    "manual_review": false,
+    "retrieval": {
+      "precision_over_returned": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "recall_at_k": 1.0,
+      "hit_rate": 1.0,
+      "mrr": 1.0
+    },
+    "answer": {
+      "required_fact_hits": 1,
+      "required_fact_total": 1,
+      "missing_fact_indexes": [],
+      "forbidden_fact_count": 0,
+      "insufficient_information": false,
+      "passed": true,
+      "manual_review": false
+    },
+    "privacy": {
+      "mode": "mocked_openai_sdk_boundary",
+      "passed": true,
+      "leakage_detected": false,
+      "blocked": false,
+      "sdk_constructor_calls": 1,
+      "input_redactions": {},
+      "outbound_redactions": {},
+      "outbound_privacy_ms": 1.255
+    },
+    "sources": [
+      "leave-policy.md"
+    ],
+    "similarity_scores": [
+      0.672217
+    ],
+    "answer_attempted": true,
+    "answer_expected_fact_total": 1,
+    "retrieval_mode": "real_ollama_and_pgvector",
+    "live_llm_called": true,
+    "answer_mode": "real_anthropic",
+    "status": "completed",
+    "timing_ms": {
+      "input_privacy_ms": 4.684,
+      "embedding_ms": 171.419,
+      "retrieval_ms": 30.953,
+      "outbound_privacy_ms": 1.163,
+      "llm_generation_ms": 1213.67,
+      "total_ms": 1427.942
+    }
+  }
+}

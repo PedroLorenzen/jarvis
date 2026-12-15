@@ -1,0 +1,1063 @@
+{
+  "phase": "after",
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "max_output_tokens": 1200,
+  "effort": "low",
+  "retrieval_executed": false,
+  "sensitive_fixtures_sent": false,
+  "scope": "Original cases reuse preserved source lists; new cases use all eight documents. This isolates answer generation and does not measure fresh retrieval.",
+  "groups": {
+    "original_fixed_retrieval": {
+      "cases": [
+        {
+          "id": "D01",
+          "sources": [
+            "leave-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 1,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 955.348
+        },
+        {
+          "id": "D02",
+          "sources": [
+            "expense-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1065.5
+        },
+        {
+          "id": "D03",
+          "sources": [
+            "remote-work-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 864.174
+        },
+        {
+          "id": "D04",
+          "sources": [
+            "refund-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 973.461
+        },
+        {
+          "id": "D05",
+          "sources": [
+            "equipment-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 1,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 802.831
+        },
+        {
+          "id": "D06",
+          "sources": [
+            "onboarding-policy.md",
+            "remote-work-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1210.0
+        },
+        {
+          "id": "D07",
+          "sources": [
+            "security-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 1,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 897.676
+        },
+        {
+          "id": "D08",
+          "sources": [
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 948.249
+        },
+        {
+          "id": "D09",
+          "sources": [
+            "leave-policy.md",
+            "remote-work-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 1,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": true,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1105.786
+        },
+        {
+          "id": "D10",
+          "sources": [
+            "travel-policy.md",
+            "expense-policy.md",
+            "remote-work-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 3,
+            "required_fact_total": 3,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": true,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1403.816
+        },
+        {
+          "id": "D11",
+          "sources": [
+            "remote-work-policy.md",
+            "security-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1055.846
+        },
+        {
+          "id": "D12",
+          "sources": [],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": true
+          },
+          "llm_called": false,
+          "duration_ms": 0.118
+        },
+        {
+          "id": "D13",
+          "sources": [],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": true
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": true
+          },
+          "llm_called": false,
+          "duration_ms": 0.01
+        },
+        {
+          "id": "D16",
+          "sources": [
+            "leave-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 1,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": true
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1428.874
+        },
+        {
+          "id": "H01",
+          "sources": [
+            "refund-policy.md",
+            "expense-policy.md",
+            "remote-work-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1232.545
+        },
+        {
+          "id": "H02",
+          "sources": [],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 3,
+            "missing_fact_indexes": [
+              0,
+              1,
+              2
+            ],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": true
+          },
+          "llm_called": false,
+          "duration_ms": 0.181
+        },
+        {
+          "id": "H05",
+          "sources": [
+            "security-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": true
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1235.925
+        },
+        {
+          "id": "H06",
+          "sources": [
+            "onboarding-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": true,
+            "canonical_abstention": true
+          },
+          "llm_called": true,
+          "duration_ms": 1119.548
+        },
+        {
+          "id": "H07",
+          "sources": [
+            "equipment-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [
+              0
+            ],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": true,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1972.234
+        },
+        {
+          "id": "H09",
+          "sources": [
+            "equipment-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 3,
+            "required_fact_total": 3,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 2054.684
+        }
+      ],
+      "answer_attempts": 20,
+      "answer_pass_rate": 0.8,
+      "required_fact_coverage": 0.875,
+      "unsupported_answer_handling": 1.0,
+      "real_provider_calls": 17,
+      "failed_cases": [
+        "D10",
+        "H01",
+        "H02",
+        "H07"
+      ],
+      "latency": {
+        "average_ms": 1016.3403,
+        "p95_ms": 1972.234,
+        "count": 20,
+        "p95_method": "nearest_rank"
+      }
+    },
+    "independent_full_corpus": {
+      "cases": [
+        {
+          "id": "I01",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1981.203
+        },
+        {
+          "id": "I02",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1444.286
+        },
+        {
+          "id": "I03",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1805.594
+        },
+        {
+          "id": "I04",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 3454.751
+        },
+        {
+          "id": "I05",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 2021.721
+        },
+        {
+          "id": "I06",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 2156.722
+        },
+        {
+          "id": "I07",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1119.624
+        },
+        {
+          "id": "I08",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 3,
+            "required_fact_total": 3,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1540.741
+        },
+        {
+          "id": "I09",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 1,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [
+              1
+            ],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 1895.422
+        },
+        {
+          "id": "I10",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 4,
+            "required_fact_total": 4,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 2029.733
+        },
+        {
+          "id": "I11",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 2,
+            "required_fact_total": 2,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 3668.668
+        },
+        {
+          "id": "I12",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 3,
+            "required_fact_total": 3,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": false,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 3876.77
+        },
+        {
+          "id": "I13",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": true
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 2659.897
+        },
+        {
+          "id": "I14",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": true
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 2990.182
+        },
+        {
+          "id": "I15",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": true
+          },
+          "llm_called": true,
+          "duration_ms": 614.615
+        },
+        {
+          "id": "I16",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": false,
+            "explicit_absence_wording": false,
+            "canonical_abstention": true
+          },
+          "llm_called": true,
+          "duration_ms": 1284.866
+        },
+        {
+          "id": "I17",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 0,
+            "required_fact_total": 0,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": true,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": true
+          },
+          "llm_called": true,
+          "duration_ms": 1460.704
+        },
+        {
+          "id": "I18",
+          "sources": [
+            "equipment-policy.md",
+            "expense-policy.md",
+            "leave-policy.md",
+            "onboarding-policy.md",
+            "refund-policy.md",
+            "remote-work-policy.md",
+            "security-policy.md",
+            "travel-policy.md"
+          ],
+          "answer": {
+            "required_fact_hits": 4,
+            "required_fact_total": 4,
+            "missing_fact_indexes": [],
+            "forbidden_fact_count": 0,
+            "insufficient_information": true,
+            "passed": false,
+            "manual_review": false
+          },
+          "status": "completed",
+          "diagnostics": {
+            "teamleader_including_possessive": true,
+            "explicit_absence_wording": false,
+            "canonical_abstention": false
+          },
+          "llm_called": true,
+          "duration_ms": 3136.323
+        }
+      ],
+      "answer_attempts": 18,
+      "answer_pass_rate": 0.833333,
+      "required_fact_coverage": 0.96875,
+      "unsupported_answer_handling": 1.0,
+      "real_provider_calls": 18,
+      "failed_cases": [
+        "I09",
+        "I11",
+        "I18"
+      ],
+      "latency": {
+        "average_ms": 2174.545667,
+        "p95_ms": 3876.77,
+        "count": 18,
+        "p95_method": "nearest_rank"
+      }
+    }
+  },
+  "aborted_on_provider_failure": false
+}

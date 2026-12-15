@@ -1,0 +1,41 @@
+{
+  "scope": "real local Core/FastAPI/Ollama/pgvector/Anthropic clean Danish demonstration; isolated schema",
+  "case_id": "D02",
+  "provider": "anthropic",
+  "real_provider_calls": 1,
+  "sensitive_fixtures_sent": false,
+  "harness_correction": "Preserve original DSN credentials when selecting the isolated schema; connection.info.dsn omits passwords",
+  "unauthenticated_cliq_status": 401,
+  "http_status": 200,
+  "http_ms": 1364.142,
+  "answer_checks": {
+    "required_fact_hits": 2,
+    "required_fact_total": 2,
+    "missing_fact_indexes": [],
+    "forbidden_fact_count": 0,
+    "insufficient_information": false,
+    "passed": true,
+    "manual_review": false
+  },
+  "sources": [
+    "expense-policy.md"
+  ],
+  "metrics": {
+    "request_id": "f376934b4ffa437f8e257e29cf4a6097",
+    "input_privacy_ms": 9.349,
+    "embedding_ms": 160.386,
+    "retrieval_ms": 24.5,
+    "outbound_privacy_ms": 2.662,
+    "llm_generation_ms": 1124.131,
+    "total_ms": 1322.017,
+    "retrieved_source_count": 1,
+    "llm_called": true,
+    "external_request_blocked": false,
+    "input_redactions": {},
+    "outbound_redactions": {},
+    "similarity_scores": [
+      0.694351
+    ]
+  },
+  "public_rows_and_definition_unchanged": true
+}

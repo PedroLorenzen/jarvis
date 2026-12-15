@@ -1,5 +1,7 @@
 # 004 - Local-first RAG
 
+**Status:** Implemented
+
 ## Decision
 Use PostgreSQL, pgvector and local embedding models.
 

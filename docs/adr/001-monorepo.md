@@ -1,5 +1,7 @@
 # 001 - Monorepo Architecture
 
+**Status:** Implemented
+
 ## Decision
 Use a single repository for both applications and infrastructure.
 

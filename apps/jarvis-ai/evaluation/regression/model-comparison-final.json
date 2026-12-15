@@ -1,0 +1,6162 @@
+{
+  "language": "da",
+  "frozen_assessment_only": true,
+  "threshold_calibration": false,
+  "model_selection": false,
+  "active_model_changed": false,
+  "public_rows_unchanged": true,
+  "independent_cases": 18,
+  "original_cases": 25,
+  "stability_passes": 3,
+  "real_provider_calls": 0,
+  "profiles": [
+    {
+      "model": "nomic-embed-text:v1.5",
+      "dimensions": 768,
+      "threshold": 0.65,
+      "detected_dimensions": 768,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.410256,
+        "precision_over_returned": 0.769231,
+        "recall_at_k": 0.961538,
+        "mrr": 0.961538,
+        "hit_rate": 1.0,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 0.666667,
+        "failed_cases": [
+          "I11",
+          "I15"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.348485,
+        "precision_over_returned": 0.772727,
+        "recall_at_k": 0.931818,
+        "mrr": 0.954545,
+        "hit_rate": 0.954545,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "H02",
+          "H06",
+          "H07"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 1683038208,
+        "ollama_working_set_bytes": 263852032,
+        "ollama_private_bytes": 317501440,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1141583872,
+      "parameters": 136727040,
+      "ollama_reported_loaded_bytes": 389577440,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 132,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 590032896,
+        "peak_ollama_private_bytes": 750682112,
+        "minimum_available_physical_bytes": 1469538304,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 0,
+      "rankings": {
+        "I01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.664712
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.662674
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.640028
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.61451
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.606422
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.600319
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.585064
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.58398
+          }
+        ],
+        "I02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.714322
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.645744
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.64149
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.641177
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.636668
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.634479
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.624761
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.623665
+          }
+        ],
+        "I03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.746476
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.677419
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.668792
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.658847
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.656947
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.641284
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.633023
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.631095
+          }
+        ],
+        "I04": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.678549
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.676622
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.615627
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.610092
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.588999
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.585452
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.574907
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.567696
+          }
+        ],
+        "I05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.707838
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.683344
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.648759
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.625082
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.623671
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.616958
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.608264
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.588202
+          }
+        ],
+        "I06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.702112
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.632991
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.616992
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.613914
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.607961
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.605361
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.591966
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.576417
+          }
+        ],
+        "I07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.726397
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.634787
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.616602
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.616001
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.606183
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.605264
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.60072
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.597898
+          }
+        ],
+        "I08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.651761
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.608599
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.575842
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.565726
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.565492
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.546304
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.540213
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.539152
+          }
+        ],
+        "I09": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.708428
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.696516
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.690459
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.629478
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.618827
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.610305
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.608876
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.592157
+          }
+        ],
+        "I10": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.692225
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.68319
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.645732
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.629594
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.629454
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.618928
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.61458
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.60486
+          }
+        ],
+        "I11": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.691566
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.6526
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.643235
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.638968
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.63686
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.624724
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.605389
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.585528
+          }
+        ],
+        "I12": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.710784
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.704589
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.642509
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.620547
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.609723
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.593637
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.591772
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.589201
+          }
+        ],
+        "I13": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.655412
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.625542
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.608599
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.60301
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.601559
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.595788
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.58759
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.586194
+          }
+        ],
+        "I14": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.630579
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.60912
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.608516
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.590249
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.582655
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.576993
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.57162
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.548888
+          }
+        ],
+        "I15": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.655146
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.652487
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.64471
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.631471
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.630949
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.611814
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.598946
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.596787
+          }
+        ],
+        "I16": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.641774
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.630726
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.609061
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.600252
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.59486
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.589404
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.581702
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.573771
+          }
+        ],
+        "I17": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.611873
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.593226
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.582605
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.572479
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.566559
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.562195
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.560507
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.515084
+          }
+        ],
+        "I18": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.676332
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.633952
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.626763
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.623524
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.617446
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.608301
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.598783
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.587077
+          }
+        ],
+        "D01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.672217
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.639506
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.601244
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.592542
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.585812
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.578888
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.575665
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.56403
+          }
+        ],
+        "D02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.694351
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.643173
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.639073
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.626501
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.619616
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.618526
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.614399
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.611869
+          }
+        ],
+        "D03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.709095
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.646788
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.63185
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.63059
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.609283
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.607333
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.595225
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.58597
+          }
+        ],
+        "D04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.676457
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.63788
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.622666
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.613025
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.600184
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.592745
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.589739
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.588441
+          }
+        ],
+        "D05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.691179
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.621632
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.606195
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.604666
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.594926
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.591796
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.591537
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.581054
+          }
+        ],
+        "D06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.739458
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.670552
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.642763
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.637054
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.630947
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.626827
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.618234
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.602755
+          }
+        ],
+        "D07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.704811
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.618868
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.613425
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.591171
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.588116
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.585191
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.582411
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.578494
+          }
+        ],
+        "D08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.723255
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.639871
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.605619
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.59346
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.593125
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.591961
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.58263
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.581969
+          }
+        ],
+        "D09": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.666361
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.65359
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.633113
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.622452
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.621356
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.598869
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.594908
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.5941
+          }
+        ],
+        "D10": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.729945
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.68197
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.65013
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.645784
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.612853
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.601399
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.597738
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.587937
+          }
+        ],
+        "D11": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.69873
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.677974
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.624889
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.610646
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.608291
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.604056
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.601996
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.591563
+          }
+        ],
+        "D12": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.61347
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.612091
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.605148
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.592865
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.57698
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.576824
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.576051
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.560091
+          }
+        ],
+        "D13": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.638274
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.606292
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.59871
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.597538
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.594119
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.584134
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.57744
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.565638
+          }
+        ],
+        "D14": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.706009
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.699193
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.650647
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.632649
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.632589
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.62125
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.616974
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.61224
+          }
+        ],
+        "D15": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.704277
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.649662
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.648938
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.635119
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.634735
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.633246
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.615547
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.604223
+          }
+        ],
+        "D16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.701276
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.642874
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.622241
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.590304
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.589904
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.585216
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.584469
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.577893
+          }
+        ],
+        "H01": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.739717
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.702932
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.697142
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.694
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.677048
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.675975
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.65225
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.646663
+          }
+        ],
+        "H02": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.636345
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.608754
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.595709
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.588598
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.576407
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.564083
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.556937
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.546233
+          }
+        ],
+        "H03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.70015
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.692446
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.663845
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.654124
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.646438
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.645794
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.636845
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.625384
+          }
+        ],
+        "H04": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.700001
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.666016
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.655052
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.641725
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.637627
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.629739
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.626106
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.620252
+          }
+        ],
+        "H05": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.719074
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.645523
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.618163
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.615398
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.611478
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.609948
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.605544
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.590643
+          }
+        ],
+        "H06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.673337
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.634673
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.611097
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.603541
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.591991
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.589802
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.585253
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.57825
+          }
+        ],
+        "H07": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.716668
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.640637
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.631616
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.6288
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.624956
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.609412
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.609233
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.58739
+          }
+        ],
+        "H08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.707335
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.627579
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.586681
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.579623
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.575837
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.568486
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.564653
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.558035
+          }
+        ],
+        "H09": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.702065
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.628515
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.623482
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.621376
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.615896
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.601146
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.594532
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.588321
+          }
+        ]
+      },
+      "query_latency": {
+        "average_ms": 95.563412,
+        "p95_ms": 142.0014,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 489.027588,
+        "p95_ms": 1449.3167,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "embeddinggemma",
+      "dimensions": 768,
+      "threshold": 0.4,
+      "detected_dimensions": 768,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.410256,
+        "precision_over_returned": 0.730769,
+        "recall_at_k": 0.923077,
+        "mrr": 0.923077,
+        "hit_rate": 0.923077,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 1.0,
+        "failed_cases": [
+          "I18"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.363636,
+        "precision_over_returned": 0.757576,
+        "recall_at_k": 0.954545,
+        "mrr": 0.954545,
+        "hit_rate": 0.954545,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "H04",
+          "H06"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 2207764480,
+        "ollama_working_set_bytes": 270434304,
+        "ollama_private_bytes": 320335872,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1672892416,
+      "parameters": 307581696,
+      "ollama_reported_loaded_bytes": 693507194,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 138,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 964104192,
+        "peak_ollama_private_bytes": 1121656832,
+        "minimum_available_physical_bytes": 1346162688,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 0,
+      "rankings": {
+        "I01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.598252
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.398385
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.39418
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.359126
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.349528
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.335333
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.285049
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.272135
+          }
+        ],
+        "I02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.549324
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.355817
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.340496
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.340133
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.324018
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.302875
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.299894
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.27222
+          }
+        ],
+        "I03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.555966
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.538167
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.349525
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.345333
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.340644
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.308182
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.27704
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.27165
+          }
+        ],
+        "I04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.448083
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.440624
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.297543
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.280371
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.265738
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.263147
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.255718
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.231125
+          }
+        ],
+        "I05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.590245
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.430327
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.424123
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.396401
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.353512
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.349984
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.343128
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.338079
+          }
+        ],
+        "I06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.542092
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.421161
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.346068
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.32978
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.266196
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.265612
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.259987
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.233303
+          }
+        ],
+        "I07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.499886
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.384927
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.377723
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.365441
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.331032
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.323442
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.284887
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.261942
+          }
+        ],
+        "I08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.524873
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.345828
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.330772
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.304155
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.280699
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.27242
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.240899
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.226845
+          }
+        ],
+        "I09": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.512011
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.44238
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.438245
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.370805
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.363179
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.309008
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.308864
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.281226
+          }
+        ],
+        "I10": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.541178
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.452749
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.386348
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.360157
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.295935
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.288879
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.28442
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.273932
+          }
+        ],
+        "I11": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.5744
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.466871
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.365058
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.359833
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.322979
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.293064
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.273414
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.251391
+          }
+        ],
+        "I12": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.538782
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.501766
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.323617
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.31752
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.312328
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.291808
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.270314
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.264556
+          }
+        ],
+        "I13": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.434955
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.371965
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.319969
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.308239
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.291442
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.274807
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.272833
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.272545
+          }
+        ],
+        "I14": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.450745
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.324998
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.241181
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.196614
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.192405
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.174237
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.131736
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.111401
+          }
+        ],
+        "I15": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.327059
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.312445
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.308631
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.304869
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.30408
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.291762
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.289043
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.266961
+          }
+        ],
+        "I16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.396058
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.289253
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.27365
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.257207
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.251308
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.227127
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.194276
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.180078
+          }
+        ],
+        "I17": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.389013
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.380553
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.34756
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.338437
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.335193
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.333192
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.307421
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.30012
+          }
+        ],
+        "I18": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.408614
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.378996
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.338868
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.315126
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.305744
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.294835
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.294766
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.293598
+          }
+        ],
+        "D01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.595325
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.380926
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.363471
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.355294
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.287409
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.282111
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.256491
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.231381
+          }
+        ],
+        "D02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.538729
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.364743
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.362552
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.326097
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.300625
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.272016
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.267683
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.225181
+          }
+        ],
+        "D03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.52859
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.503807
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.359215
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.326183
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.322049
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.306868
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.29436
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.248093
+          }
+        ],
+        "D04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.568944
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.413196
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.316708
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.277229
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.272938
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.255877
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.24352
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.215511
+          }
+        ],
+        "D05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.54941
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.435478
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.411584
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.377024
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.354474
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.328041
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.317151
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.301293
+          }
+        ],
+        "D06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.621425
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.4035
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.329163
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.307084
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.263589
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.26147
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.260296
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.227395
+          }
+        ],
+        "D07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.429865
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.286394
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.266511
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.257702
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.25243
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.246098
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.235818
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.209137
+          }
+        ],
+        "D08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.590491
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.320018
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.292388
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.290146
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.281843
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.265637
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.227195
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.216637
+          }
+        ],
+        "D09": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.530658
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.451207
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.429629
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.39729
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.364675
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.340663
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.326927
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.325501
+          }
+        ],
+        "D10": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.469058
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.441278
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.347823
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.346223
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.335325
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.273735
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.265885
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.265164
+          }
+        ],
+        "D11": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.473897
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.451442
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.382897
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.352335
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.326493
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.293587
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.290084
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.240975
+          }
+        ],
+        "D12": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.32475
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.323056
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.31904
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.313157
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.308204
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.306686
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.271139
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.251448
+          }
+        ],
+        "D13": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.273231
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.25387
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.246024
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.241382
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.239577
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.219938
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.215703
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.187503
+          }
+        ],
+        "D14": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.507949
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.387408
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.376045
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.372877
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.357123
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.337319
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.269515
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.262703
+          }
+        ],
+        "D15": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.512136
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.368957
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.31863
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.299791
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.290244
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.284167
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.25343
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.242321
+          }
+        ],
+        "D16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.616472
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.390765
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.346123
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.3418
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.332976
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.293128
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.279429
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.239705
+          }
+        ],
+        "H01": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.626653
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.471279
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.396115
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.363625
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.357863
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.345544
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.333987
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.318228
+          }
+        ],
+        "H02": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.473267
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.367078
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.358702
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.324165
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.307744
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.300913
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.255527
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.239887
+          }
+        ],
+        "H03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.541012
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.437889
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.373686
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.365595
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.351728
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.336871
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.335392
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.314413
+          }
+        ],
+        "H04": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.394229
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.345474
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.322821
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.309472
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.301044
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.274465
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.266934
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.231279
+          }
+        ],
+        "H05": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.44725
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.244956
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.232004
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.227594
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.222917
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.221786
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.202714
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.178764
+          }
+        ],
+        "H06": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.528013
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.522882
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.434869
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.383206
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.36258
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.361434
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.357027
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.314779
+          }
+        ],
+        "H07": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.518961
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.430111
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.395859
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.388648
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.378585
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.310573
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.306693
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.288135
+          }
+        ],
+        "H08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.478059
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.266902
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.250287
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.241002
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.240613
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.237435
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.206248
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.20461
+          }
+        ],
+        "H09": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.457419
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.41164
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.362471
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.357992
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.32434
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.314042
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.311419
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.280625
+          }
+        ]
+      },
+      "query_latency": {
+        "average_ms": 97.061498,
+        "p95_ms": 138.7143,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 604.1324,
+        "p95_ms": 2283.2366,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": 768,
+      "threshold": 0.5,
+      "detected_dimensions": 768,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.410256,
+        "precision_over_returned": 0.884615,
+        "recall_at_k": 0.961538,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 1.0,
+        "failed_cases": [
+          "I09"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.363636,
+        "precision_over_returned": 0.840909,
+        "recall_at_k": 0.977273,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "D11",
+          "H06"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 2153365504,
+        "ollama_working_set_bytes": 269082624,
+        "ollama_private_bytes": 320741376,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1617141760,
+      "parameters": 595776512,
+      "ollama_reported_loaded_bytes": 994605793,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 425,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 1223163904,
+        "peak_ollama_private_bytes": 1426972672,
+        "minimum_available_physical_bytes": 1204490240,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 0,
+      "rankings": {
+        "I01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.614086
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.440732
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.438116
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.409643
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.397361
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.347796
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.275791
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.250171
+          }
+        ],
+        "I02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.639549
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.484589
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.471274
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.431667
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.412664
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.387753
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.383732
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.367629
+          }
+        ],
+        "I03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.677332
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.582771
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.43166
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.424741
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.422444
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.419185
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.362547
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.298596
+          }
+        ],
+        "I04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.617505
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.595952
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.433598
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.413149
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.356486
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.353019
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.345079
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.264558
+          }
+        ],
+        "I05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.615266
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.437665
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.420212
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.407793
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.373356
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.371772
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.365876
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.29823
+          }
+        ],
+        "I06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.657887
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.476544
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.391751
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.345006
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.29872
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.29402
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.277426
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.262569
+          }
+        ],
+        "I07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.61817
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.499386
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.45374
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.40151
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.384423
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.349127
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.338881
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.287761
+          }
+        ],
+        "I08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.678176
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.364469
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.358958
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.316035
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.306721
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.299804
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.263499
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.208458
+          }
+        ],
+        "I09": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.540531
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.502367
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.456843
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.444865
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.378369
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.356485
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.340305
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.224613
+          }
+        ],
+        "I10": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.511609
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.507471
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.437182
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.379331
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.31034
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.303366
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.293464
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.293217
+          }
+        ],
+        "I11": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.622032
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.560449
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.427082
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.405156
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.404388
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.338746
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.29166
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.290661
+          }
+        ],
+        "I12": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.634557
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.599296
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.462594
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.40439
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.395641
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.387267
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.347292
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.321016
+          }
+        ],
+        "I13": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.491606
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.487968
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.449339
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.444588
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.432674
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.424225
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.402815
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.369363
+          }
+        ],
+        "I14": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.61462
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.456926
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.419706
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.377235
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.370942
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.359298
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.329455
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.321555
+          }
+        ],
+        "I15": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.425165
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.397233
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.386753
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.368068
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.361353
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.329689
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.319031
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.275498
+          }
+        ],
+        "I16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.487839
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.43939
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.430921
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.419915
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.368876
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.346022
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.345663
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.313327
+          }
+        ],
+        "I17": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.404659
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.397345
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.376175
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.357923
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.338762
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.335761
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.297104
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.292384
+          }
+        ],
+        "I18": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.579762
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.446078
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.425439
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.391997
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.370598
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.367992
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.344706
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.338504
+          }
+        ],
+        "D01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.644782
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.509082
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.45941
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.440214
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.424849
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.405084
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.303768
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.294635
+          }
+        ],
+        "D02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.653804
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.525682
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.482153
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.475971
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.447017
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.432669
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.414982
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.327902
+          }
+        ],
+        "D03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.661253
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.567105
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.472398
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.40233
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.37527
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.356508
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.352113
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.299979
+          }
+        ],
+        "D04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.661605
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.466006
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.385521
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.383513
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.38107
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.359969
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.321271
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.227175
+          }
+        ],
+        "D05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.707852
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.495338
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.443521
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.403475
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.399997
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.39722
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.355042
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.329658
+          }
+        ],
+        "D06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.714903
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.467714
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.413214
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.338742
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.306431
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.305649
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.298631
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.261765
+          }
+        ],
+        "D07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.622679
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.424066
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.407508
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.403941
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.352863
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.35239
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.34762
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.32247
+          }
+        ],
+        "D08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.706746
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.351087
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.318213
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.293918
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.29054
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.287927
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.276957
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.227327
+          }
+        ],
+        "D09": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.533915
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.438701
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.419819
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.394478
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.375616
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.368015
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.338563
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.299155
+          }
+        ],
+        "D10": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.568433
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.507475
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.386218
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.381974
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.381572
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.35961
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.30332
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.273404
+          }
+        ],
+        "D11": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.560755
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.485035
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.479502
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.430683
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.38997
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.354114
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.320974
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.287329
+          }
+        ],
+        "D12": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.386761
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.311874
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.281313
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.27961
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.275097
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.257187
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.251589
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.250485
+          }
+        ],
+        "D13": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.456339
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.443623
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.436244
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.410937
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.395835
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.37626
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.351977
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.347409
+          }
+        ],
+        "D14": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.615812
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.446698
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.42393
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.403728
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.401432
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.375214
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.367575
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.267227
+          }
+        ],
+        "D15": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.663685
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.515019
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.478681
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.458567
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.448663
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.428271
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.426384
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.328042
+          }
+        ],
+        "D16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.721227
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.524953
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.421284
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.41948
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.387143
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.370151
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.309715
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.282206
+          }
+        ],
+        "H01": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.601099
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.492869
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.492651
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.388794
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.387942
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.374438
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.355358
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.311651
+          }
+        ],
+        "H02": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.583215
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.410438
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.364948
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.357018
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.353984
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.346864
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.26531
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.231575
+          }
+        ],
+        "H03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.639383
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.537816
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.444168
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.417132
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.361906
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.352097
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.350479
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.322674
+          }
+        ],
+        "H04": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.642868
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.549981
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.455006
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.419025
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.413963
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.375945
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.372476
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.366606
+          }
+        ],
+        "H05": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.600313
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.410902
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.376228
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.363368
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.350147
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.349787
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.309101
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.297158
+          }
+        ],
+        "H06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.514666
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.470308
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.462814
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.37607
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.350825
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.332001
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.331439
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.321958
+          }
+        ],
+        "H07": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.634145
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.537893
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.480945
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.464847
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.464365
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.442899
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.390925
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.330165
+          }
+        ],
+        "H08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.656076
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.319433
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.316972
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.302679
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.284329
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.262925
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.242524
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.181489
+          }
+        ],
+        "H09": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.640377
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.454502
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.429786
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.413651
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.398436
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.378137
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.376455
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.34858
+          }
+        ]
+      },
+      "query_latency": {
+        "average_ms": 327.309836,
+        "p95_ms": 434.7081,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 1334.654725,
+        "p95_ms": 2909.6239,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    },
+    {
+      "model": "qwen3-embedding:0.6b",
+      "dimensions": null,
+      "threshold": 0.5,
+      "detected_dimensions": 1024,
+      "status": "completed",
+      "resource_eligible": true,
+      "model_loaded_by_this_run": true,
+      "independent": {
+        "precision_at_k": 0.358974,
+        "precision_over_returned": 0.846154,
+        "recall_at_k": 0.884615,
+        "mrr": 0.923077,
+        "hit_rate": 0.923077,
+        "applicable_cases": 13,
+        "unsupported_cases": 3,
+        "unsupported_rejection_rate": 1.0,
+        "failed_cases": [
+          "I09",
+          "I10"
+        ]
+      },
+      "original_assessment": {
+        "precision_at_k": 0.348485,
+        "precision_over_returned": 0.886364,
+        "recall_at_k": 0.954545,
+        "mrr": 1.0,
+        "hit_rate": 1.0,
+        "applicable_cases": 22,
+        "unsupported_cases": 2,
+        "unsupported_rejection_rate": 0.5,
+        "failed_cases": [
+          "D11",
+          "H06",
+          "H07"
+        ]
+      },
+      "baseline_memory": {
+        "total_physical_bytes": 16727465984,
+        "available_physical_bytes": 3260682240,
+        "ollama_working_set_bytes": 257613824,
+        "ollama_private_bytes": 321085440,
+        "ollama_process_count": 9,
+        "runner_process_count": 0,
+        "unreadable_processes": 0
+      },
+      "working_set_budget_bytes": 1868226560,
+      "parameters": 595776512,
+      "ollama_reported_loaded_bytes": 994605793,
+      "memory": {
+        "sample_interval_ms": 100,
+        "samples": 423,
+        "sampler_errors": 0,
+        "peak_ollama_working_set_bytes": 1215709184,
+        "peak_ollama_private_bytes": 1428828160,
+        "minimum_available_physical_bytes": 2296930304,
+        "unreadable_processes": 0,
+        "headroom_breached": false,
+        "scope": "Ollama and its descendant workers; working-set sums can double-count shared pages"
+      },
+      "pass_growth_bytes": 6348800,
+      "rankings": {
+        "I01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.608956
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.431954
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.421425
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.399057
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.357815
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.341119
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.280506
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.236559
+          }
+        ],
+        "I02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.632045
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.454933
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.44607
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.415094
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.39181
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.389953
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.377498
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.349662
+          }
+        ],
+        "I03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.66119
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.556123
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.399767
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.394723
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.393959
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.373845
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.324925
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.276959
+          }
+        ],
+        "I04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.602966
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.599716
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.419398
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.394896
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.354142
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.328571
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.328384
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.273191
+          }
+        ],
+        "I05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.597709
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.408565
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.377253
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.372109
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.359147
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.332234
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.324205
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.293041
+          }
+        ],
+        "I06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.642224
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.429556
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.358597
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.317937
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.277752
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.276566
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.258471
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.249185
+          }
+        ],
+        "I07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.612118
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.476535
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.43886
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.377066
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.372925
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.31731
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.313731
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.291917
+          }
+        ],
+        "I08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.656364
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.342488
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.318896
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.302747
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.298165
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.281641
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.263925
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.225883
+          }
+        ],
+        "I09": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.524558
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.462162
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.433932
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.412482
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.343116
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.321115
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.318433
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.213175
+          }
+        ],
+        "I10": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.496707
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.492836
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.425839
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.382672
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.293002
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.291685
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.28629
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.28415
+          }
+        ],
+        "I11": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.624372
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.54701
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.414283
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.398045
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.369263
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.335273
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.295358
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.290821
+          }
+        ],
+        "I12": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.636853
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.591999
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.44908
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.395117
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.379247
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.375327
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.332504
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.317287
+          }
+        ],
+        "I13": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.47778
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.458983
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.428218
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.425695
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.424205
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.405873
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.388863
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.37027
+          }
+        ],
+        "I14": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.596362
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.449742
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.41421
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.365869
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.354344
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.347968
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.328969
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.3079
+          }
+        ],
+        "I15": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.417501
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.375488
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.361557
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.353387
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.333281
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.320355
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.309967
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.262618
+          }
+        ],
+        "I16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.46854
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.419682
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.407556
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.399858
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.369809
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.337573
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.329594
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.303115
+          }
+        ],
+        "I17": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.398907
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.382654
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.358106
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.353579
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.338583
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.335216
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.296791
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.296005
+          }
+        ],
+        "I18": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.583483
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.456949
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.406185
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.388294
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.367849
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.347138
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.345759
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.32678
+          }
+        ],
+        "D01": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.631827
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.49789
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.440142
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.414754
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.412397
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.39027
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.309541
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.282514
+          }
+        ],
+        "D02": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.655439
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.508203
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.469433
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.465387
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.440749
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.437904
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.399844
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.330359
+          }
+        ],
+        "D03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.648602
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.530336
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.450909
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.384304
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.34873
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.324649
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.323979
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.274617
+          }
+        ],
+        "D04": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.647481
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.44624
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.37535
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.364635
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.348488
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.341321
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.298337
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.217446
+          }
+        ],
+        "D05": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.69932
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.46768
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.415939
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.404434
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.378741
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.373429
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.366996
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.322284
+          }
+        ],
+        "D06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.698458
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.427258
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.383681
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.316102
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.297255
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.294578
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.294501
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.240923
+          }
+        ],
+        "D07": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.618609
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.39858
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.395542
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.391615
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.347848
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.335497
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.334551
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.329347
+          }
+        ],
+        "D08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.683977
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.317263
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.304292
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.281578
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.277907
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.274197
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.262448
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.233313
+          }
+        ],
+        "D09": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.512041
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.43275
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.40699
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.394283
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.385657
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.369632
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.330465
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.314195
+          }
+        ],
+        "D10": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.55018
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.506382
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.370499
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.359215
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.356371
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.352873
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.31093
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.277484
+          }
+        ],
+        "D11": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.542276
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.46168
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.444723
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.40377
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.377935
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.330238
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.300489
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.290293
+          }
+        ],
+        "D12": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.369265
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.301143
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.278383
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.266268
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.263161
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.254254
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.250397
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.231104
+          }
+        ],
+        "D13": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.436212
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.415099
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.406408
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.40514
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.389291
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.377467
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.337092
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.331609
+          }
+        ],
+        "D14": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.606698
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.446817
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.407261
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.394285
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.373908
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.373305
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.359111
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.248881
+          }
+        ],
+        "D15": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.668419
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.491973
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.469408
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.447283
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.440931
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.435266
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.414544
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.332551
+          }
+        ],
+        "D16": [
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.721589
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.523639
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.411077
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.407227
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.364384
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.349418
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.31108
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.26252
+          }
+        ],
+        "H01": [
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.585189
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.488341
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.488103
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.371311
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.366197
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.35657
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.332449
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.293419
+          }
+        ],
+        "H02": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.541221
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.368234
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.340165
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.315959
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.314534
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.310286
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.243895
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.220381
+          }
+        ],
+        "H03": [
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.628565
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.511817
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.433107
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.391123
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.358677
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.344281
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.332125
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.304264
+          }
+        ],
+        "H04": [
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.620562
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.519283
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.439178
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.401286
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.387518
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.358414
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.350438
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.346154
+          }
+        ],
+        "H05": [
+          {
+            "source": "security-policy.md",
+            "similarity": 0.602217
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.40169
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.367109
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.362309
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.340779
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.329023
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.308072
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.298539
+          }
+        ],
+        "H06": [
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.500339
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.45571
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.450869
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.346093
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.327187
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.316129
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.309283
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.295815
+          }
+        ],
+        "H07": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.617778
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.490349
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.4571
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.450601
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.414438
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.404799
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.358905
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.335729
+          }
+        ],
+        "H08": [
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.633738
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.29636
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.2776
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.271729
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.271495
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.267583
+          },
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.234517
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.183394
+          }
+        ],
+        "H09": [
+          {
+            "source": "equipment-policy.md",
+            "similarity": 0.621507
+          },
+          {
+            "source": "onboarding-policy.md",
+            "similarity": 0.435128
+          },
+          {
+            "source": "leave-policy.md",
+            "similarity": 0.404874
+          },
+          {
+            "source": "expense-policy.md",
+            "similarity": 0.402676
+          },
+          {
+            "source": "refund-policy.md",
+            "similarity": 0.397135
+          },
+          {
+            "source": "security-policy.md",
+            "similarity": 0.364989
+          },
+          {
+            "source": "remote-work-policy.md",
+            "similarity": 0.359118
+          },
+          {
+            "source": "travel-policy.md",
+            "similarity": 0.334123
+          }
+        ]
+      },
+      "query_latency": {
+        "average_ms": 339.463545,
+        "p95_ms": 474.3367,
+        "count": 129,
+        "p95_method": "nearest_rank"
+      },
+      "document_latency": {
+        "average_ms": 1283.011162,
+        "p95_ms": 2654.5803,
+        "count": 8,
+        "p95_method": "nearest_rank"
+      }
+    }
+  ]
+}
